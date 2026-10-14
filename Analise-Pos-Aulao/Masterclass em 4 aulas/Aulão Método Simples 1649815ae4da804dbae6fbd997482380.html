@@ -1,0 +1,811 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Aulão Método Simples</title><meta name="data-notion-page-icon" content="👨🏻‍🏫"/><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%22.9em%22%20font-size%3D%2290%22%3E%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB%3C%2Ftext%3E%3C%2Fsvg%3E"/><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+/* For default-background callouts, render the border outline. */
+.callout.block-color-default_background {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+/*
+ * Toggles and callouts hold arbitrary content, so they can easily be taller
+ * than a page. They must stay breakable: avoiding breaks inside them makes
+ * Chromium push the whole block onto the next page, which leaves the previous
+ * page mostly empty before every long toggle.
+ */
+details,
+aside {
+	margin: 1.25em 0;
+}
+
+/* Keep a toggle's title on the same page as the start of its content. */
+summary {
+	page-break-after: avoid;
+	break-after: avoid;
+}
+
+/*
+ * Toggle headings render as <h1/h2/h3 style="display:inline-block"> inside
+ * <summary>. Without this reset, the heading's margin-top pushes it below the
+ * ::marker (▼), so the triangle and the title appear on separate lines.
+ */
+summary h1,
+summary h2,
+summary h3,
+summary h4 {
+	margin-top: 0;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding-inline: 0.125rem;
+	padding-block: 0.375rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+/*
+ * Render emoji icons using a ::before pseudo-element to keep the glyph
+ * out of the DOM textContent traversal. This avoids double-rendering icons
+ * in callouts and page titles.
+ * NOTE(slim/html-export-pseudo-icons): I can't tagref this because it will
+ * flag as a duplicate tag after codegen.
+ */
+.icon[data-emoji]::before {
+	content: attr(data-emoji);
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	margin-right: 0.4em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.tab {
+	margin: 1.25em 0;
+	padding-inline: 1rem;
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style></head><body><article id="1649815a-e4da-804d-bae6-fbd997482380" class="page sans" data-notion-page-icon="👨🏻‍🏫"><header><img class="page-cover-image" src="https://images.unsplash.com/photo-1630705605873-5d7776c38d78?ixlib=rb-4.0.3&amp;q=85&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb" style="object-position:center 39.959999999999994%"/><div class="page-header-icon page-header-icon-with-cover"><span class="icon" data-emoji="👨🏻‍🏫"></span></div><h1 class="page-title" dir="auto">Aulão Método Simples</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><details id="3a99815a-e4da-8031-ac6a-e72ea92443f8" open="" class="toggle" dir="auto"><summary>Coisas que vão ser o próximo passo</summary><div class="indented"><p id="3a99815a-e4da-8092-b8cb-cd9f4662661f" class="" dir="auto">Produção de conteúdo<div class="indented"><p id="3a99815a-e4da-80f2-8a74-ea4c5ece92df" class="" dir="auto">Aprofundando em: níveis de consciência, linha editorial, stories, destaques, bio, quantidade, formatos </p></div></p><p id="3a99815a-e4da-8013-9ed7-f774be213f37" class="" dir="auto">Níveis de trafego<div class="indented"><p id="3a99815a-e4da-801c-b88c-c1938bf634d6" class="" dir="auto">Estratégia de distribuição, objetivos, site e tal.</p></div></p><p id="3a99815a-e4da-800c-8b01-e384188610de" class="" dir="auto">Flow up e crm. Acompanhamento de cliente.</p><hr id="3b49815a-e4da-80cf-bf8a-de3380e42653" dir="auto"/></div></details><p id="3b49815a-e4da-8065-b43b-d796ce002030" class="" dir="auto">Pintado de Azul - Ganchos de Copy</p><p id="3b49815a-e4da-804c-9287-d9765b0bc961" class="" dir="auto">Pintado de Verde - rever</p><p id="3b49815a-e4da-80c7-9345-d134f58b0460" class="" dir="auto">Pintado de Vermelho - talvez cortar</p><hr id="3e09815a-e4da-8034-92cc-ca5de829c089" dir="auto"/><p id="3e09815a-e4da-804e-b0de-dedcc093bc51" class="" dir="auto">Eu montei esse material aqui para ser um Aulão de 1 dia só</p><p id="3e09815a-e4da-8093-af4d-fb2f4f044630" class="" dir="auto">Agora eu preciso de uma versão de 2 dias</p><p id="3e09815a-e4da-80e9-bf22-cc3b90b2fdd6" class="" dir="auto">E preciso de uma versão de 4 dias - Conhecimento Básico, Gravação de Anúncios, Plataforma, Mão na Massa.</p><hr id="3c39815a-e4da-807d-aaec-dceee1ddc3b2" dir="auto"/><h1 id="3e09815a-e4da-8046-b3b3-fa22add6c3d4" class="" dir="auto">Conhecimentos Básicos</h1><h3 id="1669815a-e4da-80ad-80ed-c8b8808f6281" class="" dir="auto">Quem eu sou (lembrar meus bordões) pau na maquina, tamj de verdade, Rock in Roll</h3><p id="3a99815a-e4da-8052-a14b-c63fc512180f" class="" dir="auto">Fala galera, meu nome é Florencio</p><p id="1679815a-e4da-804b-a8c0-f0925b8805f0" class="" dir="auto">Trabalho com marketing digital tem uns 10 anos, comecei fazendo lançamento de info produtos, virei corretor, vendi por 2 anos planos de saúde, até ser convidado a ser responsável pelo produção de conteúdo pago da corretora!</p><p id="3b49815a-e4da-8005-8a6c-c64266cb60da" class="" dir="auto">Eu sou o que o mercado chama de Copywriter, è uma função que acaba bebendo de varias fontes, da produção de conteúdo, de produção de anúncio, montagem de estratégia, tudo! </p><p id="1679815a-e4da-80f0-80ff-e912b2b95cec" class="" dir="auto">você acaba virando uma pessoa que entende com profundidade Trafego pago, trafego orgânico, produção de conteúdo, copywriting, Funis de venda, tem que saber tudo né?!! hahaha</p><p id="1679815a-e4da-80f4-b8ed-f0f035c02030" class="" dir="auto">Eu tenho dois bordões que uso muito que são: Pau na máquina e tmj de verdade! <mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong>[explicar os bordões]</strong></mark></p><p id="1679815a-e4da-8085-9d22-df6b8bb8dd13" class="" dir="auto">Eu vou te ensinar a minha metodologia, é um jeito específico de fazer! Validada, simples, rápida e barata <mark class="highlight-blue_background" data-notion-highlight="blue_background">pra você aumentar seu volume de clientes e f</mark><mark class="highlight-blue_background" data-notion-highlight="blue_background"><strong>echar mais vendas</strong></mark><mark class="highlight-blue_background" data-notion-highlight="blue_background">! </mark></p><p id="1649815a-e4da-802e-98df-ecebfe7be9d8" class="" dir="auto">Existe uma porrada de gente ensinando uma porrada de estratégia, prometendo a bala de prata, prometendo um método secreto, eu vou te mostrar uma simples e rápida. que funciona pra você começar, é o arroz e feijão, é pegar o que eu vou te mostrar e fazer exatamente IGUAL. </p><p id="3b99815a-e4da-8034-8696-ced8f607cc28" class="" dir="auto">
+</p><p id="3a99815a-e4da-8076-9083-e439bb7c6abb" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">Porque você tem que me ouvir e porque eu tenho tanta certeza que isso da certo?? Depoimentos!</p><p id="3a99815a-e4da-80f3-9df7-ef91badcf961" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">Falar que quero testar outros pessoas fazendo pra ver se da certo? Ser transparente?<br/>Falar que essa turma é diferente, que estão pagando muito barato por uma aproximação máxima!</p><p id="1679815a-e4da-8054-8933-e250c3a5f57c" class="" dir="auto">E se você não estiver entendendo a gnt só avança se estiver todo mundo junto!</p><h3 id="1679815a-e4da-8006-9a9e-e267cd3fcfec" class="" dir="auto">Vamos aos avisos?</h3><p id="37a9815a-e4da-80dc-8d95-ebe76ab27d89" class="" dir="auto">O que é vender??</p><p id="37a9815a-e4da-80f5-9fd8-cd6c50b90280" class="" dir="auto">[usar um gif onde um tira e o outro colocar de volta. Na ideia de eu trazer o lead e a pessoa fazer o que tem que ser feito, venda. Se nao fica trabalho de burro, trabalho sem resultado]</p><p id="1679815a-e4da-80f4-9bdf-cf115a13d3be" class="" dir="auto">Primeiro que não vou te prometer venda! A campanha não vai vender pra você, não vai vender propriamente dito, é uma estratégia vai trazer mais clientes com a necessidade do produto que você oferece, cabe a você usar suas habilidades de venda pra fechar negócio!</p><p id="39b9815a-e4da-806f-bb9e-ca7cbc90ea85" class="" dir="auto"><mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong>[Usar a ferramenta de MQL]</strong></mark></p><p id="3949815a-e4da-80ad-b69f-d71610dbb5d6" class="" dir="auto">Deixa eu te falar uma coisa, o ser humano não gosta de vendedor, a gnt não gosta que vendam pra gente! A gente adora comprar mas odeia que vendam pra gente, é uma maluquice. A andragogia explica um pouco isso, os adultos gostam da autonomia, de saber que somos nos que estamos decidindo. <mark class="highlight-blue_background" data-notion-highlight="blue_background"><strong>[gancho para uma aula de PERSUASÃO em vendas para plano de saúde].</strong></mark></p><p id="3e09815a-e4da-80fb-abff-d3a4064ef2bc" class="" dir="auto">[falar do caso da CAMPANHA da Medsenior - [COM x SEM logo]</p><p id="39b9815a-e4da-80e4-97b2-e8ffc4270453" class="" dir="auto">Com essa estratégia, método, modo de fazer anúncio, você vai ter uma pessoa muito interessada em plano de saúde na sua frente, mas ainda assim ela vai ser resistente. Ela vai ter suas objeções. Ela vai precisar confiar em você… </p><p id="3ae9815a-e4da-80fa-8d7e-c9730f78fc63" class="" dir="auto"><mark class="highlight-default_background" data-notion-highlight="default_background">[vai precisar saber se você é capaz de ajudar, se tem conhecimento, se não é golpista, se ele vai ser o primeiro ou se você já ajudou outras pessoas, se não ajudou quem você representa]. - [pode virar uma aula a parte, isca, como passar confiança - linka o produto PMP]</mark></p><p id="3949815a-e4da-8040-a3f9-e48a7e339114" class="" dir="auto">Você sabe vender? Se garante na venda? Então vai funcionar! O se garante não é que todo mundo que você fala você vende, isso é irreal, não existe. Mas é você ter consciência que é uma pessoa capacitada e fez o possível, não ficou com preguiça e tal. </p><p id="3e09815a-e4da-803f-8fba-c4f5c272852d" class="" dir="auto">[posso falar o trecho que a Drianda falou sobre pesquisar na internet, a internet ser omnichannel. Sobre quando a pessoa precisar, ela faz uma associação com o que ela já conhece ou já viu].</p><p id="3949815a-e4da-8079-ac0c-d998d91de13d" class="" dir="auto">fazendo as coisas certinho você vai conseguir falar com pessoas interessadas em contratar, e, trocar o plano de saúde. Mas o trabalho de uma boa venda ainda precisa acontecer. </p><p id="3949815a-e4da-80ca-99da-c53eddad4a0a" class="" dir="auto">Atendimento rápido, entender de regra comercial, conhecer produto e etc. <mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong>[gancho para uma aula de PERSUASÃO em vendas para plano de saúde + Formação simples].</strong></mark></p><p id="3949815a-e4da-80c8-92df-d185cd99debe" class="" dir="auto">Fechado?</p><p id="1649815a-e4da-80b7-a5fc-d438ffec8a1c" class="" dir="auto">outro aviso é que essa primeira turma eu vou pegar na mão, vou cobrar execução e vou ajudar a obter resultado, eu preciso que vocês executem, que vendam, para eu ajudar e ir melhorando o que vocês estão fazendo. Não consigo te ajudar, não consigo corrigir alguma coisa, se você não estiver fazendo nada.</p><p id="39b9815a-e4da-80fa-ac91-d47a3e9f12a0" class="" dir="auto">100 x 0 sempre vai ser zero!</p><p id="3949815a-e4da-80c2-a473-d99dda90fc99" class="" dir="auto"> Então, conta comigo real, vamos com tudo! tmj de verdade! </p><p id="1649815a-e4da-8018-aef1-c3fc23dbafe0" class="" dir="auto">Agora vocês estão em postura de alunos, e como alunos eu vou tratar vocês como filhos, então pode ser que saiam alguns esporros e palavras duras, mas ai tu segura o choro e pau na maquina!</p><p id="1669815a-e4da-8083-a6e0-ebb7ebdb2f3a" class="" dir="auto">Como eu já falei, a gnt só vai avançar se todos estiverem no mesmo nível de entendimento, portanto, alguns sabem mais que outros, então eu vou começar do zero e vamos avançando, vou começar de basicão e vamos seguindo, blz?</p><hr id="3949815a-e4da-80dd-a334-d34bc6629d34" dir="auto"/><h3 id="3949815a-e4da-807b-b209-d14468517e6a" class="" dir="auto">Ferramentas</h3><p id="1669815a-e4da-80c4-b57d-f33c2e6f249a" class="" dir="auto">O que você vai precisar de ferramenta para implementar essa estratégia: PC (o celular só vai servir para acompanhar), um celular e dinheiro. Item Bônus: Lapela.</p><hr id="1679815a-e4da-80dc-b49b-e751c1b9f244" dir="auto"/><h3 id="1669815a-e4da-80fb-886c-ee04d6579a9c" class="" dir="auto">Roteiro do Aulão</h3><p id="1669815a-e4da-80e5-a02b-c66207c4c3d5" class="" dir="auto">EXPLICAR ESTRUTURA DA AULA - Passos e Etapas</p><p id="39b9815a-e4da-8012-b4d6-e3878eb48091" class="" dir="auto">Explicar como será a divisão dos dias.</p><p id="3979815a-e4da-8095-b666-f3e925877b44" class="" dir="auto">Preciso apresentar um conceito, porque sem isso a sua visão de resultado pode ficar desajustada! Esse conceito você vai aplicar para a método que eu vou ensinar, e pra todo o resto as estratégias da sua vida!</p><p id="3e09815a-e4da-804e-8369-d5d40d177444" class="" dir="auto">Marketing básico - marketing é comunicação. Marketing é análise e execução. o que é marketing Alfredo soares. Marketing é identificação de público, de produto, de linha narrativa. Marketing não é promoção, um vídeo criativo e diferentão, isso é o que o público comum pintou. Marketing é uma ferramenta que você usa para vender mais, você implementa estratégias, colhe o resultado, colhe os números, e analisa. Se não fizer isso, não é marketing, é só um trabalho artístico, sei lá.</p><p id="1669815a-e4da-802a-bd67-e58262da3264" class="" dir="auto">[encaixar um exemplo, uma parábola, uma analogia]</p><p id="3e09815a-e4da-80d2-affe-e34936a0adc6" class="" dir="auto">[O seu jeito de trabalhar é fazendo PaP, ligação fria, internet e evento][colocar uma métrica para cada um e mostrar que um vale mais a pena que outros, e você tá perdendo tempo com o que não entrega nada]</p><p id="39b9815a-e4da-8001-bbb2-c935e311419e" class="block-color-red_background" data-notion-highlight="red_background" dir="auto">Explico isso não existe venda sem marketing assim como não existe marketing sem venda. Quando você vende por indicação, quando você vai em uma reunião presencial você faz marketing, com sua postura, apresentação, vestimenta, o jeito que você fala ou persuadi a pessoa. <mark class="highlight-red_background" data-notion-highlight="red_background">- isso aqui eu acho irrelevante, no que tange uma aula enxuta [isso não entra no aulão mas pode virar conteúdo]</mark></p><p id="39b9815a-e4da-8021-860e-c0dc61bb15bb" class="" dir="auto">
+</p><p id="1669815a-e4da-80fc-a5ce-c81a27a00653" class="" dir="auto">Explicação básica de marketing digital - é marketing só que na internet - (analogia do pap.) </p><p id="39b9815a-e4da-80e2-869c-c27bce484028" class="" dir="auto">A alguns anos atrás era tradição você pensar em Globo quando se falava em copa do mundo, em 2026 a caze TV, um canal de youtube, desbancou a inabalável e gigantesca emissora de TV. O dinheiro corre atras dos olhos.</p><p id="39b9815a-e4da-8051-a98b-f0ceccd91439" class="" dir="auto">Presta atenção nesses dados:</p><p id="39b9815a-e4da-808b-b59e-f0a354395fc9" class="" dir="auto">99% dos adolescentes de 15 a 17 anos já tem perfil nas redes sociais. Ah Pedro, mas adolescente não compra plano de saúde… Não compra hoje!</p><p id="39b9815a-e4da-802a-abd9-e6453e4e91c3" class="" dir="auto">Mais da metade da geração Z da mais credibilidade a internet do que a mídia tradicional. Segundo eles, a essência do jornalismo se perdem, todo conteúdo de grandes programas são enviesado.</p><p id="39b9815a-e4da-80bd-bb5d-fef84f43a533" class="" dir="auto">Todo dinheiro em anúncios, 50% ficava na TV no ano de 2022</p><p id="39b9815a-e4da-80a4-b46a-c41bad347973" class="" dir="auto">em 2025, foi para 37%</p><p id="39b9815a-e4da-80da-a4dc-e651d078e1c6" class="" dir="auto">E a previsão é que esse número continue caindo ano a ano. </p><p id="39b9815a-e4da-8088-b713-f9b8cb8a5dd6" class="" dir="auto">O crescimento do investimento em anúncios digitais cresce ano após ano. Mesmo as TVs ainda sendo gigantes e falando com uma grande massa, elas ganham dinheiro com patrocínio, e o patrocínio acontece nas …? propagandas! O que você faz quando passa uma propaganda? VOCÊ PEGA O CELULAR.<mark class="highlight-teal_background" data-notion-highlight="teal_background"> </mark><mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong>[anexar as fontes - CENP, tic kids online brasil, deloitte]. </strong></mark><a href="https://youtu.be/qgdnW8-UR8s?si=nzDg0-IZg8T_vUYu">https://youtu.be/qgdnW8-UR8s?si=nzDg0-IZg8T_vUYu</a></p><p id="39b9815a-e4da-80c4-95d7-ea068de82af7" class="" dir="auto">Isso é só para explicar o porque você não pode fechar os olhos pra isso!</p><p id="39b9815a-e4da-8077-9d5a-ef449ab90a89" class="" dir="auto">
+</p><p id="39b9815a-e4da-8090-a7b8-fe2858336644" class="" dir="auto">E como funciona a estratégia que você vai aprender hoje?</p><p id="1669815a-e4da-8057-abb3-f050f7b0d9d1" class="" dir="auto">analogia do pé de maçã - essa estratégia vai funcionar para pessoas que estão propensas a comprar! <mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong>[fazer uma animação com VEO3].</strong></mark></p><p id="1669815a-e4da-8091-911e-ccbd05a32244" class="" dir="auto">entendendo o raciocino da meta ads, marketing digital e anúncios - você vai ter um produto (o que você vende) x local conversão (onde você vende) x publico (para quem você vende). Três pilares para ter sucesso no marketing digital ou meta ads. O melhor raciocínio, que já vale essa aula, já paga essa aula, é sempre olhar para esse raciocínio aqui e sempre ir melhorando cada pilar, da até mesmo para pensar essa raciocínio fora do digital. Na vida real ligação (vida real ligação x marketing digital meta ads), produto - plano de saúde, local ligação, qual publico? você precisa validar e depois melhorar, valida e melhora, valida e melhora!</p><p id="1669815a-e4da-80ef-aa65-c1a3fcb0b96f" class="" dir="auto">a ordem é PRODUTO&gt;PUBLICO&gt;LOCAL (conhecimento sobre a coisa)</p><p id="3949815a-e4da-8012-9a7a-f719fa4e39f7" class="" dir="auto">Isso se refere mais a Entender o produto, saber quem a pessoa que compra e ser bom o local de conversão!</p><hr id="1669815a-e4da-8055-ac2a-c514e406e108" dir="auto"/><h3 id="3e09815a-e4da-802f-89bf-f841aabc6b03" class="" dir="auto">Acho que posso pausar aqui</h3><hr id="3e09815a-e4da-809c-84be-ec6b66309192" dir="auto"/><h1 id="3e09815a-e4da-8041-b214-e7d211536368" class="" dir="auto">Gravação de Anúncios</h1><p id="1669815a-e4da-80bc-8645-d89090b23e7a" class="" dir="auto">criativo - mostrar imagens ruins cheia de textos e valores e logos [tabela]. </p><p id="3e09815a-e4da-80b6-aea0-da395f354631" class="" dir="auto">faça uma imagem limpa destacando 1 beneficio. [busco pessoas cansadas]</p><p id="3e09815a-e4da-80d9-84e0-f9b9bc1051d7" class="" dir="auto">se não gosta de gravar faça um vídeo montagem no Canva. teste carrossel! </p><p id="3e09815a-e4da-80a4-802b-d9831273f9d3" class="" dir="auto">grave vídeo isso que vai te diferenciar. </p><p id="3e09815a-e4da-80e2-ae8f-f81d56f8cf1c" class="" dir="auto">você precisar passar o ar de autoridade, credibilidade, você passa isso em um lugar luxuoso? sim, mas só? não. Você passa isso falando de um jeito difícil? sim, mas só assim? não. </p><p id="3e09815a-e4da-80e3-8397-e963f19fbba0" class="" dir="auto">Seja autentico, a autoridade e a credibilidade vem de quem você é e não DO QUE VOCÊ È. não seja um personagem tbm, se você quer vender para empresários você pode pensar em se vestir chique de terno e tal, para conectar com o empresário, mas você odeia terno, por exemplo, isso não vai durar, você vai perder a motivação vai perder a vontade, e pior, não vai atrair ninguém, pq quando você não é uma coisa você não consegue conectar com isso, fica nítido que aquilo não é você!</p><div data-notion-highlight="default" dir="auto"><ul id="3e09815a-e4da-80ec-958e-eecceaa9b20b" class="block-color-default to-do-list" data-notion-highlight="default"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked">masterclass - pessoal x comercial - quer postar de biquini, posta! (eu falo pra ela sobre ser ela mesma, mas as consequências sobre isso. (montar uma aula separada sobre isso - pode ser um produto de venda. perfil comercial x pessoal).</span><div class="indented"></div></li></ul></div><p id="1669815a-e4da-80f3-9519-eb592fd7664a" class="" dir="auto">tudo no criativo tem que ser intencional e estratégico - poq o celular esta na mesa? pq esta de óculos?</p><p id="1669815a-e4da-8083-85bf-f7f88d2909bc" class="" dir="auto">vai gravar na sala de casa? não tem problema se essa for sua vibe -<mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong> [usar exemplo de pessoas que gravam do jeito que se sentem bem]</strong></mark></p><p id="1669815a-e4da-80b0-81e5-fcea1c988af9" class="" dir="auto">uma coisa é “não tem problema” outra coisa é “tô com preguiça”</p><p id="1659815a-e4da-8008-88d1-ef7cab51a0c6" class="block-color-default" data-notion-highlight="default" dir="auto">persona - preciso ajudar ela a montar uma persona pra ela vender. não precisa ser uma coisa complicada, uma coisa simples para ela direcionar a fala do anúncio</p><p id="3e09815a-e4da-80ab-b908-d7b2c2e11916" class="" dir="auto">
+</p><div data-notion-highlight="default" dir="auto"><ul id="3e09815a-e4da-8083-9149-dbedb6cfdddd" class="block-color-default to-do-list" data-notion-highlight="default"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked">Contexto do ambiente - na rua (na rua ou na frente do hospital),  no escritório estruturado (escritório bonito}, em casa.</span><div class="indented"><ul id="3e09815a-e4da-8075-b229-d0bd96f599e0" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked">Vídeo bom rouba cliente</span><div class="indented"></div></li></ul><ul id="3e09815a-e4da-80ba-a85f-db9b76bb97d5" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked">a internet deixou de ser coisa de amador. Quem cresceu até período da pandemia, não sabe nada de internet. era muito fácil. Hoje é preciso profissionalismo - Vídeo Meu em um ambiente premium x lugar normal!</span><div class="indented"></div></li></ul></div></li></ul></div><div data-notion-highlight="default" dir="auto"><ul id="3e09815a-e4da-8010-9bda-c563f23211d6" class="block-color-default to-do-list" data-notion-highlight="default"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked">Exercício prático - faz um vídeo sem roteiro, de cabeça. eu deixo a pessoa fazer um vídeo como ela char que tem que ser. Depois faz um com roteiro, um vídeo dentro da estrutura dos 2 formatos que eu vou disponibilizar</span><div class="indented"></div></li></ul></div><p id="3e09815a-e4da-8011-bfa3-d44b784e9a58" class="block-color-default" data-notion-highlight="default" dir="auto">
+</p><p id="1669815a-e4da-802f-8a25-d1ad7e420e9e" class="" dir="auto">falar de criativo - método click (meu método de gravar vídeos para o mercado de plano de saúde.</p><p id="1669815a-e4da-8016-b41c-f1968fdb007a" class="" dir="auto">
+</p><p id="39b9815a-e4da-8074-b3bb-eec3620c030f" class="" dir="auto">
+</p><p id="3e09815a-e4da-8010-a9ac-def39302421a" class="" dir="auto">
+</p><hr id="3e09815a-e4da-802b-88dd-f00a5516c77d" dir="auto"/><h3 id="3e09815a-e4da-80db-ab3d-f54b6a4b0bc7" class="" dir="auto">Acho que posso pausar aqui</h3><hr id="3e09815a-e4da-80cc-ab50-de74b31e3d11" dir="auto"/><h1 id="3e09815a-e4da-8017-a1a8-d63a3b72f3f1" class="" dir="auto">Configurando Plataforma</h1><p id="1649815a-e4da-8057-8414-d40635362079" class="" dir="auto">Explicação do que é a Meta </p><p id="1649815a-e4da-803b-a319-e21a3204454c" class="" dir="auto">explicação do leilão para pobres - os três pilares [orçamento, público e comunicação] <a href="https://www.facebook.com/business/help/430291176997542?id=561906377587030&amp;helpref=faq_content&amp;utm_source=chatgpt.com">https://www.facebook.com/business/help/430291176997542?id=561906377587030&amp;helpref=faq_content&amp;utm_source=chatgpt.com</a></p><p id="1689815a-e4da-8052-9d9f-fdded20c3fdf" class="" dir="auto"><a href="https://www.facebook.com/business/help/430291176997542?id=561906377587030&amp;helpref=faq_content&amp;utm_source=chatgpt.com">https://www.facebook.com/business/help/430291176997542?id=561906377587030&amp;helpref=faq_content&amp;utm_source=chatgpt.com</a></p><p id="1689815a-e4da-8051-bca9-d59448ea1e4f" class="block-color-default" data-notion-highlight="default" dir="auto">
+</p><p id="1659815a-e4da-805a-8db8-fed40651d95d" class="block-color-default" data-notion-highlight="default" dir="auto">relacione os números com identificadores de audiência (não tenho seguidores, mas tem impressão de x pessoas que viu seu anuncio) - Basicamente é mostrar os números que importam, retenção do hook, retenção do vídeo, das pessoas que viram quantas clicaram, das que clicaram quantas preencheram o formulário. <strong>Mas bater muito na tecla de que a pessoa que realmente importa, ela não interage, ela não curte, não deixa comentário, mas ela tá ali assistindo! </strong>Aqui posso falar sobre métrica principal e métrica secundária. </p><p id="1659815a-e4da-80ff-8628-f603d767a8a0" class="block-color-default" data-notion-highlight="default" dir="auto">destacar a importância do teste (é uma campanha simples e inalterável, o teste vai ficar na parte de publico e criativo - a estratégia é sempre a mesma, o que muda é pra quem a gnt ta falando, a peça criativa e algumas pequenas configurações)</p><p id="39b9815a-e4da-80b4-9f11-ec3c199b27c3" class="block-color-default" data-notion-highlight="default" dir="auto">
+</p><p id="39b9815a-e4da-8077-83ae-f2d6d914ec22" class="" dir="auto">Configurações da plataforma - </p><p id="39b9815a-e4da-8080-adb0-e7a55b396cb3" class="" dir="auto">explicação dos passos (ter um perfil no facebook, ter um perfil no instagram, criar uma pagina, configurar a pagina, configurar seu instagram, conhecendo o MBS, configurando o MBS, conhecendo o gerenciador, criando campanha - Campanha, conjunto, anúncios - , criativos, como calcular o retorno).</p><p id="3e09815a-e4da-80af-84b4-fac0991cf506" class="" dir="auto">
+</p><p id="1669815a-e4da-8037-b545-cdded1ebd7e5" class="" dir="auto">objetivo de campanha - cadastro e mensagem whatsapp - dica para mulheres, só para mulheres bonitas? Não, para as simpáticas também. sempre selecione cadastro e se possível elimine gênero masculino!</p><p id="1669815a-e4da-8019-ad64-e644d71f6df0" class="" dir="auto">
+</p><p id="1669815a-e4da-801b-9968-dcfbfb5951a2" class="" dir="auto">falar de campanha</p><p id="1669815a-e4da-8010-8a56-ffd173fd6e48" class="" dir="auto">falar de conjunto</p><p id="1669815a-e4da-8073-9744-c99f56a22bd9" class="" dir="auto">falar de anúncio</p><p id="1669815a-e4da-80ac-9c18-da408450da7f" class="" dir="auto"><mark class="highlight-teal_background" data-notion-highlight="teal_background"><strong>[COLOCAR FONTE EM TUDO]</strong></mark></p><p id="1659815a-e4da-80ca-a95a-dee3dfc8801e" class="block-color-default" data-notion-highlight="default" dir="auto">monitoramento e interpretação (aula de métricas)</p><p id="16d9815a-e4da-8069-8a26-f9bf07d9b9fd" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">trecho sobre analise de métricas - mostrar a coluna de detalhamento</p><p id="1669815a-e4da-8090-811c-db8a9118558d" class="" dir="auto">
+</p><p id="39b9815a-e4da-804f-b5ce-cb7b7a8e8c77" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">deixar claro que isso é uma fase inicial, que já vai colocar pessoas interessadas e consequentemente dinheiro no bolso. Mas que o inteligente é você produzir conteúdo, essa é a fase 2, para você se preparar para os dias que o anúncio não estiver legal. </p><p id="39b9815a-e4da-8057-a304-d0b329ec58b6" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">Analogia com Ruana no período da copa. É preciso ter uma visão de mercado! Analogia de Liana, é preciso atender, e fazer follow up! Esse lead comprado é dinheiro, a partir do momento que você captou ele, ele passa a ser um ativo da sua empresa, até o momento que ele falar sim ou falar “para de encher meu saco”.</p><p id="39b9815a-e4da-8022-a305-fb53f38df476" class="" dir="auto">
+</p><p id="1649815a-e4da-801b-962e-ff43054405e4" class="block-color-blue_background" data-notion-highlight="blue_background" dir="auto"><mark class="highlight-red" data-notion-highlight="red">EU JA TENTEI E NAO DEU CERTO! TENTA DE NOVO!</mark></p><p id="1649815a-e4da-8074-b436-d145d5859892" class="" dir="auto">tem alguém que precisa do seu conteúdo ruim. Você não tem que achar porra nenhuma, quem tem que achar é sua audiência, e como você vai saber se sua audiência tá gostando? com os números, e você só vai ter os números como? “fazendo” parabéns, temos um gênio que entendeu o jogo!</p><p id="39b9815a-e4da-80ce-9c7e-e49d566c363d" class="" dir="auto">Frase final de impacto!</p><hr id="3e09815a-e4da-80fa-a6a8-dccae679152a" dir="auto"/><hr id="3e09815a-e4da-808f-a7ec-e72bd8ddbf75" dir="auto"/><hr id="3949815a-e4da-80b8-ada7-dfeb14d12d72" dir="auto"/><p id="3e09815a-e4da-80e9-b4ac-e9e7b527f45c" class="" dir="auto">
+</p><h2 id="3e09815a-e4da-8057-950b-f90cf85ae040" class="" dir="auto">Tarefas e Coisas Extras</h2><p id="1669815a-e4da-80d0-b5d0-d1bc1c43d3ae" class="" dir="auto">bônus - plataforma diferentes. o raciocínio de trafego é o mesmo para qlqr plataforma, a única coisa que vai mudar é o criativo, você precisa adaptar a linguagem da plataforma, linguagem não é likedin mais serio, tiktok mais cômico. Linguagem da plataforma é a dimensão do vídeo, o estilo do conteúdo da plataforma e etc.</p><p id="1669815a-e4da-806f-b07c-f009e5936a66" class="" dir="auto">
+</p><p id="1669815a-e4da-8016-b014-f27ff9b13a04" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">montar apresentação tirando print das etapas, pegar um perfil para isso</p><p id="1669815a-e4da-80f9-96bb-dac73ac5911b" class="block-color-teal_background" data-notion-highlight="teal_background" dir="auto">anotar o que as pessoas vão precisar fazer em cada etapa (etapa de criar o perfil do facebook - nome, e mail e etc | criar página do facebook - nome, horário e etc)</p><p id="1669815a-e4da-8080-99ce-c04329276507" class="" dir="auto">bônus - robô que analisa seu perfil do instagram <a href="https://app.notion.com/p/PROMPT-analista-de-BIO-16c9815ae4da80eb8e2ce8c5d86bdf6f?pvs=21" data-notion-page-id="16c9815a-e4da-80eb-8e2c-e8c5d86bdf6f" data-notion-space-id="d60f3435-6048-4208-aba3-436eedc2e28b">PROMPT analista de BIO</a> , robô que cria as copys dos anúncios <a href="https://app.notion.com/p/PROMPT-criador-de-copys-16d9815ae4da80d4a537c3bf4cbf4ce4?pvs=21" data-notion-page-id="16d9815a-e4da-80d4-a537-c3bf4cbf4ce4" data-notion-space-id="d60f3435-6048-4208-aba3-436eedc2e28b">PROMPT criador de copys</a> , robo que analisa as métricas dos anúncios <a href="https://chatgpt.com/g/g-uuElLpD2u-facebook-ads-virtual-assistant">https://chatgpt.com/g/g-uuElLpD2u-facebook-ads-virtual-assistant</a>.</p><div data-notion-highlight="red_background" dir="auto"><ul id="3e09815a-e4da-80d8-a573-c78618e5be84" class="block-color-red_background to-do-list" data-notion-highlight="red_background"><li><input type="checkbox" class="checkbox checkbox-on" disabled="" checked=""/> <span class="to-do-children-checked">Estrutura de MQL - ferramenta</span><div class="indented"></div></li></ul></div><hr id="3809815a-e4da-8091-beda-ef95bfb9ba62" dir="auto"/><p id="3e09815a-e4da-8053-b53f-dad651d34f79" class="" dir="auto">
+</p></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>

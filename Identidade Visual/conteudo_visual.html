@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identidade Editorial de Conteúdo - Mais Leads Por Favor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --verde-tatico: #2D3E2C;
+            --verde-musgo: #588048;
+            --verde-limao: #E4FD97;
+            --laranja-acao: #FF5A26;
+            --branco-puro: #FFFFFF;
+            --branco-gelo: #F7F9F7;
+            --cinza-texto: #1A201A;
+            --borda-suave: #E2E6E2;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--branco-gelo);
+            color: var(--cinza-texto);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        header {
+            margin-bottom: 50px;
+            border-bottom: 3px solid var(--verde-limao);
+            padding-bottom: 25px;
+        }
+
+        h1 {
+            color: var(--verde-tatico);
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-size: 1.15rem;
+            color: #555;
+            margin: 0;
+        }
+
+        h2 {
+            color: var(--verde-tatico);
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-top: 45px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge-tag {
+            background-color: var(--verde-musgo);
+            color: white;
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* Box Racional */
+        .card-box {
+            background: var(--branco-puro);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            border-left: 6px solid var(--verde-musgo);
+        }
+
+        .grid-racional {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .item-racional {
+            background: var(--branco-gelo);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--borda-suave);
+        }
+
+        .item-racional h4 {
+            margin: 0 0 8px 0;
+            color: var(--verde-tatico);
+            font-size: 1.1rem;
+        }
+
+        .item-racional p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        /* Galeria de Exemplos */
+        .grid-exemplos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        .card-post {
+            background: var(--branco-puro);
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            border: 1px solid var(--borda-suave);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease;
+        }
+
+        .card-post:hover {
+            transform: translateY(-4px);
+        }
+
+        .card-post img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 3px solid var(--verde-tatico);
+        }
+
+        .post-info {
+            padding: 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .post-tipo {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--laranja-acao);
+            margin-bottom: 5px;
+        }
+
+        .post-titulo {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--verde-tatico);
+            margin: 0 0 15px 0;
+        }
+
+        .post-desc {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .post-bullets {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 15px 0;
+            font-size: 0.85rem;
+        }
+
+        .post-bullets li {
+            margin-bottom: 6px;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .post-bullets li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: var(--verde-musgo);
+            font-weight: bold;
+        }
+
+        /* Regras de Formato */
+        .format-bar {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .format-pill {
+            background: var(--verde-tatico);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .format-pill.stories {
+            background: var(--verde-musgo);
+        }
+
+        .format-pill span {
+            color: var(--verde-limao);
+            font-size: 0.9rem;
+        }
+
+        /* Prompt Box */
+        .prompt-box {
+            background: #111611;
+            color: #DDE3DD;
+            padding: 25px;
+            border-radius: 10px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.88rem;
+            line-height: 1.5;
+            position: relative;
+            overflow-x: auto;
+            border: 1px solid #2D3E2C;
+            margin-top: 15px;
+        }
+
+        .btn-copy {
+            background: var(--laranja-acao);
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            float: right;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <header>
+            <h1>Identidade Visual de Conteúdo</h1>
+            <p class="subtitle">Guia estratégico, diretrizes editoriais e exemplos reais para carrosséis e posts do Mais Leads Por Favor (MLPF).</p>
+        </header>
+
+        <!-- SEÇÃO 1: RACIONAL -->
+        <h2>1. O Racional Estratégico <span class="badge-tag">Por que Vende</span></h2>
+        
+        <div class="card-box">
+            <p style="margin-top: 0; font-size: 1.05rem;">
+                No marketing digital para corretores de planos de saúde, a maioria das pessoas comete o mesmo pecado: posts azuis genéricos feitos no Canva, com fotos de médicos sorrindo e títulos institucionais chatos. Essa identidade editorial foi desenhada especificamente para quebrar a inércia do feed.
+            </p>
+
+            <div class="grid-racional">
+                <div class="item-racional">
+                    <h4>1. Quebra de Padrão Brutal</h4>
+                    <p>O estilo de caderno de desenho com tinta nanquim preta e caneta marcadora interrompe a rolagem do polegar na hora. Ele se destaca instantaneamente em qualquer tela.</p>
+                </div>
+                <div class="item-racional">
+                    <h4>2. Didática Visual de Alta Velocidade</h4>
+                    <p>Metáforas ilustradas (como o corretor estressado ou o funil vazando) ensinam conceitos complexos de tráfego e vendas em menos de um segundo, sem forçar o leitor a ler textões.</p>
+                </div>
+                <div class="item-racional">
+                    <h4>3. Humanização e Tribo</h4>
+                    <p>O traço manual imperfeito passa a impressão de alguém anotando um segredo no guardanapo de uma cafeteria. Isso gera proximidade imediata e reforça o lema "Tamo junto de verdade".</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 2: FORMATOS -->
+        <h2>2. Formatos Sagrados <span class="badge-tag">Regra de Tela</span></h2>
+        <div class="card-box" style="border-left-color: var(--laranja-acao);">
+            <p style="margin-top: 0;">
+                O Instagram não privilegia mais o formato quadrado 1:1. Hoje a regra do jogo é reter a atenção ocupando a maior área física possível do smartphone:
+            </p>
+            <div class="format-bar">
+                <div class="format-pill">
+                    Feed e Carrossel <span>[ 4:5 | 1080 x 1350 px ]</span>
+                </div>
+                <div class="format-pill stories">
+                    Stories e Reels <span>[ 9:16 | 1080 x 1920 px ]</span>
+                </div>
+            </div>
+            <p style="margin-bottom: 0; font-size: 0.9rem; color: #666;">
+                Nota: O enquadramento fechado com moldura preta desenhada à mão deve respeitar rigorosamente essas margens para que o Instagram não corte o traço.
+            </p>
+        </div>
+
+        <!-- SEÇÃO 3: GALERIA DE EXEMPLOS -->
+        <h2>3. Casos de Uso na Prática <span class="badge-tag">3 Exemplos Reais</span></h2>
+        <p>Abaixo estão as 3 imagens geradas sob medida aplicando o prompt mestre e as cores da marca. Cada uma cumpre um papel psicológico diferente no funil de conteúdo:</p>
+
+        <div class="grid-exemplos">
+            
+            <!-- Exemplo 1: Capa -->
+            <div class="card-post">
+                <img src="exemplo_post_1_capa.jpg" alt="Exemplo de Capa com Avatar Florencio">
+                <div class="post-info">
+                    <span class="post-tipo">Função 01 • Gancho (Capa)</span>
+                    <h3 class="post-titulo">A Capa Provocativa</h3>
+                    <p class="post-desc">Usada para abrir carrosséis de opinião, quebra de mito ou histórias de bastidor.</p>
+                    <ul class="post-bullets">
+                        <li><strong>Presença do Avatar:</strong> Florencio apontando com carisma e atitude.</li>
+                        <li><strong>Grifo Verde Limão:</strong> Marca-texto puxando o olhar diretamente para a promessa.</li>
+                        <li><strong>Efeito no Corretor:</strong> Para a rolagem e desperta curiosidade imediata.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Exemplo 2: Slide Didático -->
+            <div class="card-post">
+                <img src="exemplo_post_2_didatico.jpg" alt="Exemplo de Slide Didático sem Avatar">
+                <div class="post-info">
+                    <span class="post-tipo">Função 02 • Didática e Dor</span>
+                    <h3 class="post-titulo">O Slide da Dor Real</h3>
+                    <p class="post-desc">Usado nos slides internos do carrossel para ensinar métricas, funis e erros comuns.</p>
+                    <ul class="post-bullets">
+                        <li><strong>Sem Avatar do Mentor:</strong> O herói da cena é o próprio corretor exausto.</li>
+                        <li><strong>Metáfora Clara:</strong> Celular mudo com zero notificações e alerta em laranja.</li>
+                        <li><strong>Efeito no Corretor:</strong> Identificação emocional instantânea com o problema.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Exemplo 3: CTA Fechamento -->
+            <div class="card-post">
+                <img src="exemplo_post_3_cta.jpg" alt="Exemplo de Fechamento com Libras e CTA">
+                <div class="post-info">
+                    <span class="post-tipo">Função 03 • Conversão (Fechamento)</span>
+                    <h3 class="post-titulo">O CTA com o Sinal 🤟</h3>
+                    <p class="post-desc">O slide final para transformar leitores em comentários, leads no WhatsApp ou seguidores.</p>
+                    <ul class="post-bullets">
+                        <li><strong>Sinal de Libras (🤟):</strong> Uma única mão erguida com o polegar aberto, postura firme e natural.</li>
+                        <li><strong>Grito de Guerra:</strong> "Pau na Máquina!" selando o posicionamento.</li>
+                        <li><strong>Ação Clara:</strong> Comando simples e direto com o "Comente LEADS".</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SEÇÃO 4: A REGRA DO AVATAR -->
+        <h2>4. A Regra do Avatar <span class="badge-tag">Quando Usar</span></h2>
+        <div class="card-box">
+            <h4 style="color: var(--verde-tatico); margin-top: 0; font-size: 1.15rem;">Onde colocar o Florencio:</h4>
+            <p>Apenas em <strong>Capas de Opinião</strong> e no <strong>Slide de Fechamento (CTA)</strong>. Se ele aparecer em todos os slides, o conteúdo perde o foco no problema do corretor e fica cansativo.</p>
+            <h4 style="color: var(--verde-tatico); font-size: 1.15rem;">Onde colocar o Corretor / Cliente:</h4>
+            <p style="margin-bottom: 0;">Em todos os slides intermediários de explicação, gráficos e cenários de mercado. O corretor precisa ver a dor dele retratada na folha de papel.</p>
+        </div>
+
+        <!-- SEÇÃO 5: O PROMPT MESTRE -->
+        <h2>5. O Prompt Mestre para Geração <span class="badge-tag">Copie e Cole</span></h2>
+        <div class="prompt-box">
+VOCÊ É: O Diretor de Arte e Ilustrador Editorial do Florencio (Mais Leads Por Favor).
+SUA MISSÃO: Gerar ilustrações para carrosséis e posts do Instagram seguindo a identidade "Organic Sketchbook".
+
+REGRAS DE ESTILO & COMPOSIÇÃO:
+- Formato: Proporção vertical 4:5 (feed) ou 9:16 (stories/reels), fechado dentro de uma moldura preta grossa desenhada à mão, estilo quadrinho editorial. Nunca usar 1:1 ou 3:4.
+- Estilo: Ilustração orgânica de caderno de rascunho (sketchbook), feita com tinta preta nanquim e caneta marcadora texturizada. Traço grosso, solto e imperfeito.
+- Fundo: Papel branco limpo com leve textura fosca natural (#FFFFFF a #F7F9F7).
+
+PALETA DE CORES (IDENTIDADE MLPF):
+- Linhas: Tinta preta pura com textura de pincel/nanquim.
+- Preenchimento Principal: Verde musgo (#588048) e verde tático (#2D3E2C) em camadas de marcador com hachuras.
+- Grifos e Marcações: Verde limão (#E4FD97) como caneta marca-texto sobre palavras-chave ou fundos leves.
+- Destaque Crítico (Opcional): Laranja vibrante (#FF5A26) com moderação para alertas ou chamadas.
+
+PERSONAGENS:
+- Post Didático/Cenário de Mercado: Ilustre o corretor de seguros ou clientes comuns em situações reais do cotidiano de vendas (sem o mentor).
+- Quando solicitado "Avatar" ou "Florencio": Ilustre o personagem masculino com porte atlético, barba curta completa e falhada, óculos de armação preta moderna, boné verde com aba para frente e camiseta verde. Quando for fechamento ou comando motivacional, utilize a pose erguendo apenas UMA mão com o sinal de "I Love You" em Libras com o polegar aberto (🤟), mantendo o outro braço relaxado ao lado do corpo.
+
+TEXTOS:
+- Todo o texto dentro do desenho deve estar em português do Brasil, escrito com caligrafia manual orgânica, negrito e legível.
+        </div>
+
+    </div>
+</body>
+</html>
