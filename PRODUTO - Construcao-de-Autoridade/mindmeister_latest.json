@@ -1,0 +1,1173 @@
+{
+  "meta": {
+    "extractedAt": "2026-10-31T20:18:53.949Z",
+    "mapId": 4004658917,
+    "rootId": 4004658917,
+    "totalNodes": 54,
+    "totalDiscussionsWithComments": 10,
+    "totalComments": 16
+  },
+  "tree": {
+    "id": 4004658917,
+    "title": "Construção de\rAutoridade Digital",
+    "cleanTitle": "Construção de\nAutoridade Digital",
+    "parentId": null,
+    "rank": 1,
+    "childIds": [
+      4004663080,
+      4004663115,
+      4004663131,
+      4004663161
+    ],
+    "smartLineColor": null,
+    "isCollapsed": false,
+    "notes": null,
+    "attachments": [],
+    "threadResolutionStatus": "unresolved",
+    "commentsCount": 0,
+    "comments": [],
+    "childrenCount": 4,
+    "children": [
+      {
+        "id": 4004663080,
+        "title": "Fase 01 - Fortalecimento Mental",
+        "cleanTitle": "Fase 01 - Fortalecimento Mental",
+        "parentId": 4004658917,
+        "rank": 1,
+        "childIds": [
+          4004730695,
+          4004730774,
+          4004730791
+        ],
+        "smartLineColor": "#4070FF",
+        "isCollapsed": false,
+        "notes": null,
+        "attachments": [],
+        "threadResolutionStatus": "unresolved",
+        "commentsCount": 4,
+        "comments": [
+          {
+            "id": 5618785,
+            "createdAt": "2026-05-13T16:50:27.000Z",
+            "updatedAt": "2026-05-13T16:50:27.000Z",
+            "userId": 81681580,
+            "text": "vai ser o fortalecimento Mental, a fase que eu preciso que a pessoa entenda a importância da produção de conteúdo, entender que, se ela quer resultado, vai fazer pra vida toda!"
+          },
+          {
+            "id": 5618787,
+            "createdAt": "2026-05-13T16:50:46.000Z",
+            "updatedAt": "2026-05-13T16:50:46.000Z",
+            "userId": 81681580,
+            "text": "Pode ser um único vídeo batendo nessa tecla!"
+          },
+          {
+            "id": 5618803,
+            "createdAt": "2026-05-13T17:03:22.000Z",
+            "updatedAt": "2026-05-13T17:03:22.000Z",
+            "userId": 81681580,
+            "text": "Live so Sobral 197, 285, 286, 331, 338"
+          },
+          {
+            "id": 5618852,
+            "createdAt": "2026-05-13T17:38:14.000Z",
+            "updatedAt": "2026-05-13T17:38:14.000Z",
+            "userId": 81681580,
+            "text": "A pessoa entende que producao de conteudo e um oficio, nao uma campanha. · Se quer resultado, vai fazer pra vida toda — nao por 3 meses de teste. · Alinhamento de expectativa: disciplina, volume, longo prazo. · Sem esse alicerce, tudo que vier nas proximas fases vai rachar na primeira dificuldade. Saida: Compromisso consciente com o projeto."
+          }
+        ],
+        "childrenCount": 3,
+        "children": [
+          {
+            "id": 4004730695,
+            "title": "Motivo 01",
+            "cleanTitle": "Motivo 01",
+            "parentId": 4004663080,
+            "rank": 1,
+            "childIds": [
+              4004663420
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 1,
+            "children": [
+              {
+                "id": 4004663420,
+                "title": "Movimento 1 — Quebrar a ilusão\rdo resultado rápido\nA maioria das pessoas entra na\rprodução de conteúdo com uma\rexpectativa de campanha: faz por\rum tempo, vê resultado, decide se\rcontinua. Esse mindset garante\rabandono.\nVocê precisa quebrar isso antes de\rqualquer estratégia. A pergunta\rque abre essa conversa é direta:\r\"Você está disposto a fazer isso\rpor 2 anos sem saber se vai dar\rcerto?\"\nSe a resposta for hesitante, você já\rtem informação importante.",
+                "cleanTitle": "Movimento 1 — Quebrar a ilusão\ndo resultado rápido\nA maioria das pessoas entra na\nprodução de conteúdo com uma\nexpectativa de campanha: faz por\num tempo, vê resultado, decide se\ncontinua. Esse mindset garante\nabandono.\nVocê precisa quebrar isso antes de\nqualquer estratégia. A pergunta\nque abre essa conversa é direta:\n\"Você está disposto a fazer isso\npor 2 anos sem saber se vai dar\ncerto?\"\nSe a resposta for hesitante, você já\ntem informação importante.",
+                "parentId": 4004730695,
+                "rank": 1,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 4004730774,
+            "title": "Motivo 02",
+            "cleanTitle": "Motivo 02",
+            "parentId": 4004663080,
+            "rank": 2,
+            "childIds": [
+              4004663453
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 1,
+            "children": [
+              {
+                "id": 4004663453,
+                "title": "Movimento 2 — Ancorar na\ridentidade, não na motivação\nMotivação oscila. Identidade\rsustenta.\nA virada que precisa acontecer é\rde \"eu vou fazer conteúdo\" para\r\"eu sou uma pessoa que produz\rconteúdo\". Parece sutil, mas muda\rtudo — porque identidade não\rnegocia com o humor do dia.\nO Gymrats é o exemplo perfeito\raqui. Ele não foi 365 dias porque\restava animado todos os dias. Foi\rporque \"ir à academia\" virou parte\rde quem ele é. O projeto precisa da\rmesma transição.",
+                "cleanTitle": "Movimento 2 — Ancorar na\nidentidade, não na motivação\nMotivação oscila. Identidade\nsustenta.\nA virada que precisa acontecer é\nde \"eu vou fazer conteúdo\" para\n\"eu sou uma pessoa que produz\nconteúdo\". Parece sutil, mas muda\ntudo — porque identidade não\nnegocia com o humor do dia.\nO Gymrats é o exemplo perfeito\naqui. Ele não foi 365 dias porque\nestava animado todos os dias. Foi\nporque \"ir à academia\" virou parte\nde quem ele é. O projeto precisa da\nmesma transição.",
+                "parentId": 4004730774,
+                "rank": 1,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 4004730791,
+            "title": "Motivo 03",
+            "cleanTitle": "Motivo 03",
+            "parentId": 4004663080,
+            "rank": 3,
+            "childIds": [
+              4004663477
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 1,
+            "children": [
+              {
+                "id": 4004663477,
+                "title": "Movimento 3 — Mapear os\rinimigos reais da consistência\nAntes de começar, você precisa\rsaber o que vai tentar matar o\rprojeto. Não de forma abstrata —\rde forma específica para aquela\rpessoa.\nAs perguntas certas aqui:\n\nO que te fez largar projetos\rparecidos antes?\nQuais são os dias ou situações em\rque você sabe que vai querer\rparar?\nO que precisaria acontecer para\rvocê continuar mesmo nesses\rdias?\n\nAs respostas viram o \"sistema de\rcontenção\" que você monta junto\rcom ela.",
+                "cleanTitle": "Movimento 3 — Mapear os\ninimigos reais da consistência\nAntes de começar, você precisa\nsaber o que vai tentar matar o\nprojeto. Não de forma abstrata —\nde forma específica para aquela\npessoa.\nAs perguntas certas aqui:\n\nO que te fez largar projetos\nparecidos antes?\nQuais são os dias ou situações em\nque você sabe que vai querer\nparar?\nO que precisaria acontecer para\nvocê continuar mesmo nesses\ndias?\n\nAs respostas viram o \"sistema de\ncontenção\" que você monta junto\ncom ela.",
+                "parentId": 4004730791,
+                "rank": 1,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4004663115,
+        "title": "Fase 02 - Identidade e Perfil",
+        "cleanTitle": "Fase 02 - Identidade e Perfil",
+        "parentId": 4004658917,
+        "rank": 2,
+        "childIds": [
+          4005389572,
+          4005389279,
+          4005388183,
+          4089413646
+        ],
+        "smartLineColor": "#A179F2",
+        "isCollapsed": false,
+        "notes": null,
+        "attachments": [],
+        "threadResolutionStatus": "unresolved",
+        "commentsCount": 2,
+        "comments": [
+          {
+            "id": 5618789,
+            "createdAt": "2026-05-13T16:51:55.000Z",
+            "updatedAt": "2026-05-13T16:51:55.000Z",
+            "userId": 81681580,
+            "text": "aqui a gente precisa entender quem é a pessoa, o oerfil dela, para na hora da produção de conteúdo, ficar tudo natural, e facilitar a fase 1, porque se é mais natural é mais facil, fica mais divertido. Também vamos precisar identificar a missão, promessa, e etc. qual desafio do perfil?"
+          },
+          {
+            "id": 5618858,
+            "createdAt": "2026-05-13T17:40:55.000Z",
+            "updatedAt": "2026-05-13T17:40:55.000Z",
+            "userId": 81681580,
+            "text": "Entender quem e a pessoa: como comunica, o que e natural, o que a faz travar.\n\n· Quanto mais natural o conteudo, mais facil de manter. Mais facil, mais sustentavel.\n\n· Definir missao, promessa central e o desafio especifico do perfil.\n\n· Construir o tom de voz, o posicionamento e a narrativa de origem.\n\nSaida: Tom de voz, posicionamento e promessa central definidos"
+          }
+        ],
+        "childrenCount": 4,
+        "children": [
+          {
+            "id": 4005389572,
+            "title": "Quem eu sou",
+            "cleanTitle": "Quem eu sou",
+            "parentId": 4004663115,
+            "rank": 1,
+            "childIds": [
+              4004663494,
+              4004663517,
+              4004663582,
+              4004663550
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 1,
+            "comments": [
+              {
+                "id": 5826820,
+                "createdAt": "2026-10-31T18:49:48.000Z",
+                "updatedAt": "2026-10-31T18:49:48.000Z",
+                "userId": 81681580,
+                "text": "A missão desse módulo é uma só: encontrar a história verdadeira que vai fazer o cliente parar o dedo no scroll."
+              }
+            ],
+            "childrenCount": 4,
+            "children": [
+              {
+                "id": 4004663494,
+                "title": "Entrega 01",
+                "cleanTitle": "Entrega 01",
+                "parentId": 4005389572,
+                "rank": 1,
+                "childIds": [
+                  4004760413
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 1,
+                "comments": [
+                  {
+                    "id": 5826821,
+                    "createdAt": "2026-10-31T18:49:57.000Z",
+                    "updatedAt": "2026-10-31T18:49:57.000Z",
+                    "userId": 81681580,
+                    "text": "*Objetivo: descobrir como você naturalmente organiza e transmite informação.*"
+                  }
+                ],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": 4004760413,
+                    "title": "Entrega 1 — Mapeamento de\rpersonalidade comunicativa\nO processo não é perguntar como\ra pessoa comunica. É fazer ela falar\re observar o padrão.\nFunciona assim: você pede pra ela\rte explicar algo que ela já domina\r— pode ser qualquer coisa, não\rprecisa ser do mercado dela.\rEnquanto ela fala, você observa e\ranota:\n\nEla foi direto ao ponto ou construiu\rcontexto antes?\nUsou exemplo real, dado, analogia\rou história?\nO humor apareceu naturalmente\rou ficou sério o tempo todo?\nQuando travou, o que fez? Voltou,\racelerou, pediu confirmação?\n\nDepois você faz o mesmo com um\rassunto que ela não domina —\rpede pra ela tentar explicar assim\rmesmo. Aí você vê como ela lida\rcom incerteza, que é onde o\rconteúdo vai testar ela com mais\rfrequência.\nO que você está procurando: o\rpadrão que se repete nos dois\rcontextos. Esse padrão é a voz\rnatural dela.",
+                    "cleanTitle": "Entrega 1 — Mapeamento de\npersonalidade comunicativa\nO processo não é perguntar como\na pessoa comunica. É fazer ela falar\ne observar o padrão.\nFunciona assim: você pede pra ela\nte explicar algo que ela já domina\n— pode ser qualquer coisa, não\nprecisa ser do mercado dela.\nEnquanto ela fala, você observa e\nanota:\n\nEla foi direto ao ponto ou construiu\ncontexto antes?\nUsou exemplo real, dado, analogia\nou história?\nO humor apareceu naturalmente\nou ficou sério o tempo todo?\nQuando travou, o que fez? Voltou,\nacelerou, pediu confirmação?\n\nDepois você faz o mesmo com um\nassunto que ela não domina —\npede pra ela tentar explicar assim\nmesmo. Aí você vê como ela lida\ncom incerteza, que é onde o\nconteúdo vai testar ela com mais\nfrequência.\nO que você está procurando: o\npadrão que se repete nos dois\ncontextos. Esse padrão é a voz\nnatural dela.",
+                    "parentId": 4004663494,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 4004663517,
+                "title": "Entrega 02",
+                "cleanTitle": "Entrega 02",
+                "parentId": 4005389572,
+                "rank": 2,
+                "childIds": [
+                  4004760462
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 1,
+                "comments": [
+                  {
+                    "id": 5826822,
+                    "createdAt": "2026-10-31T18:50:45.000Z",
+                    "updatedAt": "2026-10-31T18:50:45.000Z",
+                    "userId": 81681580,
+                    "text": "Objetivo: extrair a narrativa de origem — a razão genuína para ela ser ouvida.\n\n"
+                  }
+                ],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": 4004760462,
+                    "title": "Entrega 2 — Narrativa de origem\nAqui o processo é arqueológico.\rVocê vai escavar até achar a\rhistória real, porque a primeira\rresposta quase sempre é a\rresposta bonita.\nComeça com perguntas abertas e\rvai afunilando:\nRodada 1 — abre o terreno:\n\n\"Como você chegou até aqui?\"\n\"Qual foi o momento que você\rpercebeu que esse mercado era o\rseu?\"\n\nRodada 2 — busca a tensão:\n\n\"Teve algum momento que você\rpensou em não seguir nisso?\"\n\"Qual foi a coisa mais absurda que\rvocê viu acontecer nesse\rmercado?\"\n\"O que te indigna no jeito que isso\ré feito hoje?\"\n\nRodada 3 — conecta com o\rpúblico:\n\n\"Se você pudesse voltar e avisar\ralguém antes de cometer um erro\rclássico, o que diria?\"\n\"Por que você especificamente\rdeveria ser ouvido sobre isso, e não\rqualquer outro?\"\n\nA narrativa real está escondida nas\rrespostas da Rodada 2. A\rindignação genuína, o caso que\rmarcou, o absurdo que ela não\rconsegue esquecer — isso é o\rmaterial. Você pega isso e organiza\rna estrutura: contexto único →\rtensão ou aprendizado → conexão\rcom o problema do público.",
+                    "cleanTitle": "Entrega 2 — Narrativa de origem\nAqui o processo é arqueológico.\nVocê vai escavar até achar a\nhistória real, porque a primeira\nresposta quase sempre é a\nresposta bonita.\nComeça com perguntas abertas e\nvai afunilando:\nRodada 1 — abre o terreno:\n\n\"Como você chegou até aqui?\"\n\"Qual foi o momento que você\npercebeu que esse mercado era o\nseu?\"\n\nRodada 2 — busca a tensão:\n\n\"Teve algum momento que você\npensou em não seguir nisso?\"\n\"Qual foi a coisa mais absurda que\nvocê viu acontecer nesse\nmercado?\"\n\"O que te indigna no jeito que isso\né feito hoje?\"\n\nRodada 3 — conecta com o\npúblico:\n\n\"Se você pudesse voltar e avisar\nalguém antes de cometer um erro\nclássico, o que diria?\"\n\"Por que você especificamente\ndeveria ser ouvido sobre isso, e não\nqualquer outro?\"\n\nA narrativa real está escondida nas\nrespostas da Rodada 2. A\nindignação genuína, o caso que\nmarcou, o absurdo que ela não\nconsegue esquecer — isso é o\nmaterial. Você pega isso e organiza\nna estrutura: contexto único →\ntensão ou aprendizado → conexão\ncom o problema do público.",
+                    "parentId": 4004663517,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 4004663582,
+                "title": "Entrega 03",
+                "cleanTitle": "Entrega 03",
+                "parentId": 4005389572,
+                "rank": 3,
+                "childIds": [
+                  4004760685
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 1,
+                "comments": [
+                  {
+                    "id": 5826829,
+                    "createdAt": "2026-10-31T18:54:54.000Z",
+                    "updatedAt": "2026-10-31T18:54:54.000Z",
+                    "userId": 81681580,
+                    "text": "*Objetivo: encontrar a perspectiva única — o ângulo que só ela tem.*"
+                  }
+                ],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": 4004760685,
+                    "title": "Entrega 3 — Tom de voz\nO processo aqui é comparativo.\rVocê não define o tom no vácuo —\rvocê triangula por contraste.\nPasso 1 — referências positivas:\rpede 3 perfis ou pessoas que ela\racompanha e admira. Para cada um\rpergunta: \"O que especificamente\rte prende nesse conteúdo?\"\nPasso 2 — referências negativas:\rpede 3 perfis que ela não supora ou\rque ela acha que fazem errado.\rPara cada um: \"O que\respecificamente te irrita ou\rafasta?\"\nPasso 3 — extrai os padrões: nas\rpositivas, o que se repete vira o\rque o perfil vai ser. Nas negativas,\ro que se repete vira o que o perfil\rnunca vai ser. Isso gera uma lista de\rdois lados — é o DNA editorial.\nPasso 4 — calibra com os limites\rpessoais: pergunta diretamente\r\"Tem alguma postura ou tipo de\rconteúdo que você\rdefinitivamente não quer ter,\rindependente de funcionar?\" Esses\rlimites entram na lista do \"nunca\rvai ser\" e são inegociáveis.\nO que você entrega ao final: uma\rlista com 4 a 6 atributos do que o\rperfil é, e 4 a 6 do que ele nunca\rvai ser. Simples assim — mas esse\rdocumento vai guiar cada decisão\reditorial daqui pra frente.",
+                    "cleanTitle": "Entrega 3 — Tom de voz\nO processo aqui é comparativo.\nVocê não define o tom no vácuo —\nvocê triangula por contraste.\nPasso 1 — referências positivas:\npede 3 perfis ou pessoas que ela\nacompanha e admira. Para cada um\npergunta: \"O que especificamente\nte prende nesse conteúdo?\"\nPasso 2 — referências negativas:\npede 3 perfis que ela não supora ou\nque ela acha que fazem errado.\nPara cada um: \"O que\nespecificamente te irrita ou\nafasta?\"\nPasso 3 — extrai os padrões: nas\npositivas, o que se repete vira o\nque o perfil vai ser. Nas negativas,\no que se repete vira o que o perfil\nnunca vai ser. Isso gera uma lista de\ndois lados — é o DNA editorial.\nPasso 4 — calibra com os limites\npessoais: pergunta diretamente\n\"Tem alguma postura ou tipo de\nconteúdo que você\ndefinitivamente não quer ter,\nindependente de funcionar?\" Esses\nlimites entram na lista do \"nunca\nvai ser\" e são inegociáveis.\nO que você entrega ao final: uma\nlista com 4 a 6 atributos do que o\nperfil é, e 4 a 6 do que ele nunca\nvai ser. Simples assim — mas esse\ndocumento vai guiar cada decisão\neditorial daqui pra frente.",
+                    "parentId": 4004663582,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 4004663550,
+                "title": "Entrega 04",
+                "cleanTitle": "Entrega 04",
+                "parentId": 4005389572,
+                "rank": 4,
+                "childIds": [
+                  4004760581
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 1,
+                "comments": [
+                  {
+                    "id": 5826827,
+                    "createdAt": "2026-10-31T18:53:59.000Z",
+                    "updatedAt": "2026-10-31T18:53:59.000Z",
+                    "userId": 81681580,
+                    "text": "*Objetivo: formular em uma frase o que o seguidor vai ganhar acompanhando esse perfil.*"
+                  }
+                ],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": 4004760581,
+                    "title": "Entrega 04 — Promessa central\nO processo aqui é de destilação.\rVocê vai coletar material bruto e\rreduzir até chegar em uma frase.\nPasso 1 — coleta: pergunte\rdiretamente:\n\n\"O que você quer que as pessoas\rconsigam fazer depois de te seguir\rpor 6 meses?\"\n\"Qual problema você resolve que\rninguém mais resolve do jeito que\rvocê resolve?\"\n\"Se um seguidor seu te mandasse\ruma mensagem agradecendo, o\rque você quer que ele dissesse?\"\n\nPasso 2 — filtra: pega todas as\rrespostas e risca o que é genérico.\r\"Ajudar as pessoas\" sai. \"Entender\rplano de saúde\" sai. Fica só o que é\respecífico e tem um inimigo\rembutido.\nPasso 3 — formula: monta a frase\rno modelo \"Eu ajudo [quem] a\r[resultado específico] sem [o\rinimigo / o problema que eles têm\rhoje].\" Não precisa usar\rexatamente esse template, mas os\rtrês elementos precisam estar lá.\nPasso 4 — testa: você lê a frase\rpra ela e pergunta \"Isso é você?\"\rSe ela hesitar, ainda não é. Refaz\rcom o que ela corrigiu.",
+                    "cleanTitle": "Entrega 04 — Promessa central\nO processo aqui é de destilação.\nVocê vai coletar material bruto e\nreduzir até chegar em uma frase.\nPasso 1 — coleta: pergunte\ndiretamente:\n\n\"O que você quer que as pessoas\nconsigam fazer depois de te seguir\npor 6 meses?\"\n\"Qual problema você resolve que\nninguém mais resolve do jeito que\nvocê resolve?\"\n\"Se um seguidor seu te mandasse\numa mensagem agradecendo, o\nque você quer que ele dissesse?\"\n\nPasso 2 — filtra: pega todas as\nrespostas e risca o que é genérico.\n\"Ajudar as pessoas\" sai. \"Entender\nplano de saúde\" sai. Fica só o que é\nespecífico e tem um inimigo\nembutido.\nPasso 3 — formula: monta a frase\nno modelo \"Eu ajudo [quem] a\n[resultado específico] sem [o\ninimigo / o problema que eles têm\nhoje].\" Não precisa usar\nexatamente esse template, mas os\ntrês elementos precisam estar lá.\nPasso 4 — testa: você lê a frase\npra ela e pergunta \"Isso é você?\"\nSe ela hesitar, ainda não é. Refaz\ncom o que ela corrigiu.",
+                    "parentId": 4004663550,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 4005389279,
+            "title": "Produto",
+            "cleanTitle": "Produto",
+            "parentId": 4004663115,
+            "rank": 2,
+            "childIds": [
+              -2,
+              -10,
+              -35
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 1,
+            "comments": [
+              {
+                "id": 5826819,
+                "createdAt": "2026-10-31T18:46:28.000Z",
+                "updatedAt": "2026-10-31T18:46:28.000Z",
+                "userId": 81681580,
+                "text": "Aqui a pessoa para de enxergar o produto como “plano de saúde” e começa a enxergar a transformação que entrega.\n\nPorque o cliente não compra plano. Ele compra paz, proteção, segurança, previsibilidade, acesso, cuidado com a família e redução de risco."
+              }
+            ],
+            "childrenCount": 3,
+            "children": [
+              {
+                "id": -2,
+                "title": "Entrega 01\r",
+                "cleanTitle": "Entrega 01\n",
+                "parentId": 4005389279,
+                "rank": 1,
+                "childIds": [
+                  -46
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": -46,
+                    "title": "Exercício 1: O que você realmente\rvende (Produto Visível vs. Produto\rInvisível)\nObjetivo: Fazer a pessoa parar de\rvender a apólice ou a ferramenta\rtécnica e entender a\rtransformação real que o cliente\rcompra.\nProduto Visível: O que está no\rcontrato ou na proposta técnica\r(exemplo: plano de saúde\rempresarial coparticipativo,\rconsultoria financeira, seguro de\rvida resgatável).\nProduto Invisível: O que o cliente\rde fato compra na cabeça dele\r(exemplo: a certeza de que a filha\rvai ser atendida no melhor hospital\rda cidade sem falir a família,\rprevisibilidade no fluxo de caixa da\rempresa, fim da dor de cabeça\rcom reajustes abusivos).\nEntrega do exercício:\nA definição técnica em uma linha.\nA definição emocional em uma\rlinha (o alívio ou ganho real). Essa\rfrase vira munição direta para\rvídeos e anúncios.",
+                    "cleanTitle": "Exercício 1: O que você realmente\nvende (Produto Visível vs. Produto\nInvisível)\nObjetivo: Fazer a pessoa parar de\nvender a apólice ou a ferramenta\ntécnica e entender a\ntransformação real que o cliente\ncompra.\nProduto Visível: O que está no\ncontrato ou na proposta técnica\n(exemplo: plano de saúde\nempresarial coparticipativo,\nconsultoria financeira, seguro de\nvida resgatável).\nProduto Invisível: O que o cliente\nde fato compra na cabeça dele\n(exemplo: a certeza de que a filha\nvai ser atendida no melhor hospital\nda cidade sem falir a família,\nprevisibilidade no fluxo de caixa da\nempresa, fim da dor de cabeça\ncom reajustes abusivos).\nEntrega do exercício:\nA definição técnica em uma linha.\nA definição emocional em uma\nlinha (o alívio ou ganho real). Essa\nfrase vira munição direta para\nvídeos e anúncios.",
+                    "parentId": -2,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": -10,
+                "title": "Entrega 02",
+                "cleanTitle": "Entrega 02",
+                "parentId": 4005389279,
+                "rank": 2,
+                "childIds": [
+                  -64
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": -64,
+                    "title": "Exercício 2: Para quem você vende\r(O Cliente Real, Dores e Travas de\rVenda)\nObjetivo: Em vez de criar uma\rpersona fictícia de agência de\rpublicidade, mapear o cliente de\rcarne e osso com quem a pessoa já\rfecha negócio, integrando dores,\rdesejos e objeções em um único\rlugar.\nPasso A (O Perfil Real): Quem é o\rcliente ideal da vida real?\r(Exemplo: dono de pequena e\rmédia empresa de 30 a 50 anos,\rmães com filhos pequenos,\rprofissionais liberais).\nPasso B (Dores e Desejos): O que\rtira o sono desse cliente em\rrelação à saúde e dinheiro? O que\rele sonha em resolver?\nPasso C (O que trava a venda /\rObjeções): Quais são as 3 a 5\rfrases clássicas que esse cliente\rfala antes de travar ou recusar o\rfechamento? (Exemplo: \"está\rmuito caro\", \"plano de saúde é tudo\rigual\", \"nunca fico doente\", \"vou ver\rcom a minha esposa\").\nEntrega do exercício: Um raio-x\rcompacto do cliente em um único\rparágrafo + a lista das 5 principais\robjeções que vão alimentar\rdiretamente a criação de conteúdo\rda Fase 03.",
+                    "cleanTitle": "Exercício 2: Para quem você vende\n(O Cliente Real, Dores e Travas de\nVenda)\nObjetivo: Em vez de criar uma\npersona fictícia de agência de\npublicidade, mapear o cliente de\ncarne e osso com quem a pessoa já\nfecha negócio, integrando dores,\ndesejos e objeções em um único\nlugar.\nPasso A (O Perfil Real): Quem é o\ncliente ideal da vida real?\n(Exemplo: dono de pequena e\nmédia empresa de 30 a 50 anos,\nmães com filhos pequenos,\nprofissionais liberais).\nPasso B (Dores e Desejos): O que\ntira o sono desse cliente em\nrelação à saúde e dinheiro? O que\nele sonha em resolver?\nPasso C (O que trava a venda /\nObjeções): Quais são as 3 a 5\nfrases clássicas que esse cliente\nfala antes de travar ou recusar o\nfechamento? (Exemplo: \"está\nmuito caro\", \"plano de saúde é tudo\nigual\", \"nunca fico doente\", \"vou ver\ncom a minha esposa\").\nEntrega do exercício: Um raio-x\ncompacto do cliente em um único\nparágrafo + a lista das 5 principais\nobjeções que vão alimentar\ndiretamente a criação de conteúdo\nda Fase 03.",
+                    "parentId": -10,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": -35,
+                "title": "Entrega BÔNUS",
+                "cleanTitle": "Entrega BÔNUS",
+                "parentId": 4005389279,
+                "rank": 3,
+                "childIds": [
+                  -73
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": -73,
+                    "title": "Exercício 3 [Avançado e Opcional]:\rO Diferencial do Processo\r(Semente de Metodologia)\nStatus: Opcional. Se a pessoa\restiver começando, esse exercício\ré pulado sem nenhum prejuízo.\nObjetivo: Para quem já é mais\rexperiente ou já tem um formato\rde atendimento maduro, dar nome\ràs etapas do atendimento para não\rparecer apenas mais um vendedor\rde balcão.\nComo funciona: Mapear de 3 a 4\rpassos do processo de\ratendimento da pessoa (exemplo:\r1. Diagnóstico da apólice atual; 2.\rFiltro de rede e custos; 3.\rImplantação assistida; 4. Suporte\rpós-venda).\nEntrega do exercício: O nome do\rprocesso e a sequência de passos\rque ela segue para cuidar do\rcliente.",
+                    "cleanTitle": "Exercício 3 [Avançado e Opcional]:\nO Diferencial do Processo\n(Semente de Metodologia)\nStatus: Opcional. Se a pessoa\nestiver começando, esse exercício\né pulado sem nenhum prejuízo.\nObjetivo: Para quem já é mais\nexperiente ou já tem um formato\nde atendimento maduro, dar nome\nàs etapas do atendimento para não\nparecer apenas mais um vendedor\nde balcão.\nComo funciona: Mapear de 3 a 4\npassos do processo de\natendimento da pessoa (exemplo:\n1. Diagnóstico da apólice atual; 2.\nFiltro de rede e custos; 3.\nImplantação assistida; 4. Suporte\npós-venda).\nEntrega do exercício: O nome do\nprocesso e a sequência de passos\nque ela segue para cuidar do\ncliente.",
+                    "parentId": -35,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 4005388183,
+            "title": "Presença Digital",
+            "cleanTitle": "Presença Digital",
+            "parentId": 4004663115,
+            "rank": 3,
+            "childIds": [],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 0,
+            "children": []
+          },
+          {
+            "id": 4089413646,
+            "title": "CONSTRUÇÃO DE ARQUETIPOS",
+            "cleanTitle": "CONSTRUÇÃO DE ARQUETIPOS",
+            "parentId": 4004663115,
+            "rank": 4,
+            "childIds": [],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4004663131,
+        "title": "Fase 03 - Estratégia de Conteúdo",
+        "cleanTitle": "Fase 03 - Estratégia de Conteúdo",
+        "parentId": 4004658917,
+        "rank": 3,
+        "childIds": [
+          4005389128,
+          4005388410,
+          4005388632
+        ],
+        "smartLineColor": "#F7578C",
+        "isCollapsed": false,
+        "notes": null,
+        "attachments": [],
+        "threadResolutionStatus": "unresolved",
+        "commentsCount": 2,
+        "comments": [
+          {
+            "id": 5618790,
+            "createdAt": "2026-05-13T16:52:27.000Z",
+            "updatedAt": "2026-05-13T16:52:27.000Z",
+            "userId": 81681580,
+            "text": "identificar a persona, dores e desejos, inimigo em comum, pilares da produção de conteúdo. Também vamos determinar os formatos que serão usados, volume de produção de conteúdo, linha editorial e etc."
+          },
+          {
+            "id": 5618859,
+            "createdAt": "2026-05-13T17:41:17.000Z",
+            "updatedAt": "2026-05-13T17:41:17.000Z",
+            "userId": 81681580,
+            "text": "Identificar a persona: quem e o cliente ideal, quais sao suas dores e desejos. · Definir o inimigo em comum — o problema que une o conteudo e o publico. · Estabelecer os pilares editoriais e os formatos que serao usados. · Determinar volume de producao, frequencia e linha editorial. Saida: Plano de conteudo pronto para executar"
+          }
+        ],
+        "childrenCount": 3,
+        "children": [
+          {
+            "id": 4005389128,
+            "title": "Persona",
+            "cleanTitle": "Persona",
+            "parentId": 4004663131,
+            "rank": 1,
+            "childIds": [],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 0,
+            "children": []
+          },
+          {
+            "id": 4005388410,
+            "title": "Estudo de como fazer conteúdo",
+            "cleanTitle": "Estudo de como fazer conteúdo",
+            "parentId": 4004663131,
+            "rank": 2,
+            "childIds": [
+              4005405965
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 1,
+            "children": [
+              {
+                "id": 4005405965,
+                "title": "Narrativa - direcionamento dos\rconteúdos",
+                "cleanTitle": "Narrativa - direcionamento dos\nconteúdos",
+                "parentId": 4005388410,
+                "rank": 1,
+                "childIds": [
+                  4012006035,
+                  4012775166
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 2,
+                "children": [
+                  {
+                    "id": 4012006035,
+                    "title": "Llinha Editorial",
+                    "cleanTitle": "Llinha Editorial",
+                    "parentId": 4005405965,
+                    "rank": 1,
+                    "childIds": [
+                      4012004496,
+                      4012004465
+                    ],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 2,
+                    "children": [
+                      {
+                        "id": 4012004496,
+                        "title": "Conteúdo Rotina",
+                        "cleanTitle": "Conteúdo Rotina",
+                        "parentId": 4012006035,
+                        "rank": 1,
+                        "childIds": [
+                          4012004853
+                        ],
+                        "smartLineColor": null,
+                        "isCollapsed": false,
+                        "notes": null,
+                        "attachments": [],
+                        "threadResolutionStatus": "unresolved",
+                        "commentsCount": 0,
+                        "comments": [],
+                        "childrenCount": 1,
+                        "children": [
+                          {
+                            "id": 4012004853,
+                            "title": "Qual foi o atrativo do vídeo",
+                            "cleanTitle": "Qual foi o atrativo do vídeo",
+                            "parentId": 4012004496,
+                            "rank": 1,
+                            "childIds": [],
+                            "smartLineColor": null,
+                            "isCollapsed": false,
+                            "notes": null,
+                            "attachments": [],
+                            "threadResolutionStatus": "unresolved",
+                            "commentsCount": 0,
+                            "comments": [],
+                            "childrenCount": 0,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 4012004465,
+                        "title": "Conteúdo preparado",
+                        "cleanTitle": "Conteúdo preparado",
+                        "parentId": 4012006035,
+                        "rank": 2,
+                        "childIds": [
+                          4012004538
+                        ],
+                        "smartLineColor": null,
+                        "isCollapsed": false,
+                        "notes": null,
+                        "attachments": [],
+                        "threadResolutionStatus": "unresolved",
+                        "commentsCount": 0,
+                        "comments": [],
+                        "childrenCount": 1,
+                        "children": [
+                          {
+                            "id": 4012004538,
+                            "title": "Objetivo desse vídeo",
+                            "cleanTitle": "Objetivo desse vídeo",
+                            "parentId": 4012004465,
+                            "rank": 1,
+                            "childIds": [],
+                            "smartLineColor": null,
+                            "isCollapsed": false,
+                            "notes": null,
+                            "attachments": [],
+                            "threadResolutionStatus": "unresolved",
+                            "commentsCount": 0,
+                            "comments": [],
+                            "childrenCount": 0,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 4012775166,
+                    "title": "Criar uma IA com a a Persona e a ID\rda Autoridade para ajudar a fazer\rconteúdo.",
+                    "cleanTitle": "Criar uma IA com a a Persona e a ID\nda Autoridade para ajudar a fazer\nconteúdo.",
+                    "parentId": 4005405965,
+                    "rank": 2,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 4005388632,
+            "title": "Como a plataforma trabalha",
+            "cleanTitle": "Como a plataforma trabalha",
+            "parentId": 4004663131,
+            "rank": 3,
+            "childIds": [
+              4006090051,
+              4005388779,
+              4005388846,
+              4005550961,
+              4010935098
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 5,
+            "children": [
+              {
+                "id": 4006090051,
+                "title": "Como escolher a plataforma certa?",
+                "cleanTitle": "Como escolher a plataforma certa?",
+                "parentId": 4005388632,
+                "rank": 1,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              },
+              {
+                "id": 4005388779,
+                "title": "Algoritmo",
+                "cleanTitle": "Algoritmo",
+                "parentId": 4005388632,
+                "rank": 2,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              },
+              {
+                "id": 4005388846,
+                "title": "Peso das atividades de\rengajamento",
+                "cleanTitle": "Peso das atividades de\nengajamento",
+                "parentId": 4005388632,
+                "rank": 3,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              },
+              {
+                "id": 4005550961,
+                "title": "Inbound passivo e ativo",
+                "cleanTitle": "Inbound passivo e ativo",
+                "parentId": 4005388632,
+                "rank": 4,
+                "childIds": [],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 0,
+                "children": []
+              },
+              {
+                "id": 4010935098,
+                "title": "Instagram",
+                "cleanTitle": "Instagram",
+                "parentId": 4005388632,
+                "rank": 5,
+                "childIds": [
+                  4010935132,
+                  4010935147,
+                  4010935172,
+                  4010935239,
+                  4010935356,
+                  4010935412,
+                  4010935156
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 7,
+                "children": [
+                  {
+                    "id": 4010935132,
+                    "title": "@",
+                    "cleanTitle": "@",
+                    "parentId": 4010935098,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  },
+                  {
+                    "id": 4010935147,
+                    "title": "Nome",
+                    "cleanTitle": "Nome",
+                    "parentId": 4010935098,
+                    "rank": 2,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  },
+                  {
+                    "id": 4010935172,
+                    "title": "Destaques",
+                    "cleanTitle": "Destaques",
+                    "parentId": 4010935098,
+                    "rank": 3,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  },
+                  {
+                    "id": 4010935239,
+                    "title": "Fixados",
+                    "cleanTitle": "Fixados",
+                    "parentId": 4010935098,
+                    "rank": 4,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  },
+                  {
+                    "id": 4010935356,
+                    "title": "Foto do Perfil",
+                    "cleanTitle": "Foto do Perfil",
+                    "parentId": 4010935098,
+                    "rank": 5,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  },
+                  {
+                    "id": 4010935412,
+                    "title": "Categoria",
+                    "cleanTitle": "Categoria",
+                    "parentId": 4010935098,
+                    "rank": 6,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  },
+                  {
+                    "id": 4010935156,
+                    "title": "Bio",
+                    "cleanTitle": "Bio",
+                    "parentId": 4010935098,
+                    "rank": 7,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4004663161,
+        "title": "Fase 04 - Produção e Vendas",
+        "cleanTitle": "Fase 04 - Produção e Vendas",
+        "parentId": 4004658917,
+        "rank": 4,
+        "childIds": [
+          4006358222
+        ],
+        "smartLineColor": "#FF4019",
+        "isCollapsed": false,
+        "notes": null,
+        "attachments": [],
+        "threadResolutionStatus": "unresolved",
+        "commentsCount": 2,
+        "comments": [
+          {
+            "id": 5618792,
+            "createdAt": "2026-05-13T16:52:38.000Z",
+            "updatedAt": "2026-05-13T16:52:38.000Z",
+            "userId": 81681580,
+            "text": "produção de anúncios, vendas outbound e material para fortalecimento da produção de conteúdo e da venda, como depoimentos, etc."
+          },
+          {
+            "id": 5618860,
+            "createdAt": "2026-05-13T17:41:47.000Z",
+            "updatedAt": "2026-05-13T17:41:47.000Z",
+            "userId": 81681580,
+            "text": "Producao de anuncios e estrutura de vendas outbound. · · · Materiais de fortalecimento: depoimentos, provas sociais, cases reais. Tudo que sustenta a venda e amplifica o que o conteudo organico ja construiu. Ativar a maquina de geracao de leads de forma estruturada. Saida: Maquina de geracao de leads ativa"
+          }
+        ],
+        "childrenCount": 1,
+        "children": [
+          {
+            "id": 4006358222,
+            "title": "Meta ads",
+            "cleanTitle": "Meta ads",
+            "parentId": 4004663161,
+            "rank": 1,
+            "childIds": [
+              4006358228
+            ],
+            "smartLineColor": null,
+            "isCollapsed": false,
+            "notes": null,
+            "attachments": [],
+            "threadResolutionStatus": "unresolved",
+            "commentsCount": 0,
+            "comments": [],
+            "childrenCount": 1,
+            "children": [
+              {
+                "id": 4006358228,
+                "title": "Campanha Hiper Simples",
+                "cleanTitle": "Campanha Hiper Simples",
+                "parentId": 4006358222,
+                "rank": 1,
+                "childIds": [
+                  4006358226
+                ],
+                "smartLineColor": null,
+                "isCollapsed": false,
+                "notes": null,
+                "attachments": [],
+                "threadResolutionStatus": "unresolved",
+                "commentsCount": 0,
+                "comments": [],
+                "childrenCount": 1,
+                "children": [
+                  {
+                    "id": 4006358226,
+                    "title": "Gravação de Anúncios",
+                    "cleanTitle": "Gravação de Anúncios",
+                    "parentId": 4006358228,
+                    "rank": 1,
+                    "childIds": [],
+                    "smartLineColor": null,
+                    "isCollapsed": false,
+                    "notes": null,
+                    "attachments": [],
+                    "threadResolutionStatus": "unresolved",
+                    "commentsCount": 0,
+                    "comments": [],
+                    "childrenCount": 0,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "connections": [
+    {
+      "id": 56840743,
+      "fromId": 4005389128,
+      "fromTitle": "Persona",
+      "toId": 4005405965,
+      "toTitle": "Narrativa - direcionamento dos\nconteúdos",
+      "color": "#3DCC3D"
+    },
+    {
+      "id": 56840745,
+      "fromId": 4005389572,
+      "fromTitle": "Quem eu sou",
+      "toId": 4005405965,
+      "toTitle": "Narrativa - direcionamento dos\nconteúdos",
+      "color": "#3DCC3D"
+    }
+  ]
+}

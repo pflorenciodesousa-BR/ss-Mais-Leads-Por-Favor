@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Mental - Construção de Autoridade Digital</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --verde-musgo: #588048;
+      --verde-tatico: #2D3E2C;
+      --verde-esmeralda: #3B6E52;
+      --verde-limao: #E4FD97;
+      --laranja-acao: #FF5A26;
+      --bg-clean: #F2F4F7;
+      --bg-dark: #141D14;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      user-select: none;
+      -webkit-user-select: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: var(--bg-clean);
+      color: #1E293B;
+    }
+
+    .canvas-bg {
+      background-color: #F2F4F7;
+      transition: background-color 0.25s ease;
+    }
+
+    .dark .canvas-bg {
+      background-color: #141D14;
+    }
+
+    .node-card {
+      position: absolute;
+      width: 275px;
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      pointer-events: auto;
+      transition: box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .node-card:hover {
+      box-shadow: 0 8px 20px rgba(45, 62, 44, 0.12), 0 2px 6px rgba(45, 62, 44, 0.08);
+    }
+
+    .node-title {
+      font-size: 12.5px;
+      line-height: 1.35;
+      font-weight: 700;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+    }
+
+    .node-root .node-title {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    .dark ::-webkit-scrollbar-thumb {
+      background: #3A4F38;
+    }
+  </style>
+</head>
+<body class="h-full w-full overflow-hidden">
+
+  <!-- Barra Superior Flutuante -->
+  <header class="absolute top-4 left-4 right-4 z-30 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
+    
+    <!-- Marca & Título -->
+    <div class="flex items-center gap-3 bg-white/95 dark:bg-[#1E2B1D]/95 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-slate-200/90 dark:border-[#2D3E2C] shadow-sm pointer-events-auto">
+      <div class="w-9 h-9 rounded-xl bg-[#2D3E2C] text-[#E4FD97] font-extrabold text-xs flex items-center justify-center shadow-sm shrink-0">
+        MLPF
+      </div>
+      <div>
+        <div class="flex items-center gap-2">
+          <h1 class="text-sm font-extrabold tracking-tight text-[#2D3E2C] dark:text-white">
+            Construção de Autoridade Digital
+          </h1>
+          <span id="nodeCounter" class="text-[11px] font-bold bg-[#E4FD97] text-[#2D3E2C] px-2 py-0.5 rounded-full">
+            54 nós
+          </span>
+          <span id="commentsTotalBadge" class="text-[11px] font-bold bg-[#588048] text-white px-2 py-0.5 rounded-full flex items-center gap-1">
+            💬 16 anotações
+          </span>
+        </div>
+        <p class="text-[11px] font-medium text-slate-500 dark:text-[#A3B899]">
+          Clique nos balões para abrir discussões do mentor, exercícios e diretrizes
+        </p>
+      </div>
+    </div>
+
+    <!-- Controles Superiores -->
+    <div class="flex items-center gap-2 pointer-events-auto">
+      <!-- Busca -->
+      <div class="relative flex items-center">
+        <input id="searchInput" type="text" placeholder="Buscar fase, exercício ou anotação..." 
+          class="w-64 bg-white/95 dark:bg-[#1E2B1D]/95 backdrop-blur-md pl-9 pr-8 py-2 rounded-xl text-xs font-medium text-slate-800 dark:text-white placeholder-slate-400 border border-slate-200/90 dark:border-[#2D3E2C] shadow-sm focus:outline-none focus:ring-2 focus:ring-[#588048] transition-all">
+        <svg class="w-4 h-4 text-[#588048] absolute left-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+        <button id="btnClearSearch" class="hidden absolute right-2.5 text-slate-400 hover:text-slate-700 dark:hover:text-white text-xs font-bold">✕</button>
+      </div>
+      
+      <!-- Botões de Expansão e Conexões -->
+      <div class="flex items-center bg-white/95 dark:bg-[#1E2B1D]/95 backdrop-blur-md p-1 rounded-xl border border-slate-200/90 dark:border-[#2D3E2C] shadow-sm gap-1">
+        <button id="btnExpandAll" title="Expandir todas as caixas organizadamente" class="px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-[#2D3E2C] rounded-lg text-xs font-bold text-[#2D3E2C] dark:text-[#E4FD97] transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-[#588048] dark:text-[#E4FD97]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+          Expandir Tudo
+        </button>
+        <button id="btnCollapseAll" title="Recolher para visão compacta" class="px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-[#2D3E2C] rounded-lg text-xs font-bold text-slate-700 dark:text-slate-200 transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-[#588048]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 9L4 4m0 0v4m0-4h4m6 6l5 5m-5-5v4m0-4h4M9 15l-5 5m0 0h4m-4 0v-4m16-6l-5-5m5 5h-4m4 0V4"/></svg>
+          Recolher
+        </button>
+        <div class="w-px h-4 bg-slate-200 dark:bg-[#2D3E2C] mx-0.5"></div>
+        <button id="btnToggleCross" title="Mostrar ou ocultar as setas tracejadas entre Quem Sou Eu / Persona e Narrativa" class="px-3 py-1.5 bg-[#FF5A26]/10 text-[#FF5A26] border border-[#FF5A26]/30 dark:bg-[#FF5A26]/20 dark:text-[#FF5A26] rounded-lg text-xs font-bold transition-colors flex items-center gap-1.5">
+          <span>⤹ Setas de Narrativa: ON</span>
+        </button>
+      </div>
+
+      <!-- Alternar Tema Claro / Escuro -->
+      <button id="btnThemeToggle" title="Alternar entre Fundo Claro Clean e Modo Escuro" class="bg-white/95 dark:bg-[#2D3E2C] text-[#2D3E2C] dark:text-[#E4FD97] p-2.5 rounded-xl border border-slate-200/90 dark:border-[#2D3E2C] hover:bg-slate-100 shadow-sm transition-colors">
+        <svg id="themeIconSun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        <svg id="themeIconMoon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Controles Flutuantes de Zoom (Canto Inferior Direito) -->
+  <div class="absolute bottom-6 right-6 z-30 flex flex-col gap-1.5 bg-white/95 dark:bg-[#1E2B1D]/95 backdrop-blur-md p-1.5 rounded-2xl border border-slate-200/90 dark:border-[#2D3E2C] shadow-lg">
+    <button id="btnZoomIn" title="Aumentar Zoom" class="p-2.5 hover:bg-slate-100 dark:hover:bg-[#2D3E2C] rounded-xl text-[#2D3E2C] dark:text-[#E4FD97] transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+    </button>
+    <div id="zoomLevelText" class="text-[11px] font-extrabold text-center text-[#588048] dark:text-[#E4FD97] py-0.5">85%</div>
+    <button id="btnZoomOut" title="Diminuir Zoom" class="p-2.5 hover:bg-slate-100 dark:hover:bg-[#2D3E2C] rounded-xl text-[#2D3E2C] dark:text-[#E4FD97] transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M18 12H6"/></svg>
+    </button>
+    <div class="h-px bg-slate-200 dark:bg-[#2D3E2C] mx-1"></div>
+    <button id="btnFitView" title="Enquadrar Mapa na Tela" class="p-2.5 bg-[#588048] hover:bg-[#2D3E2C] rounded-xl text-white shadow-sm transition-all">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4h6M4 4v6m0-6l7 7m9-7h-6m6 0v6m0-6l-7 7M4 20h6m-6 0v-6m0 6l7-7m9 7h-6m6 0v-6m0 6l-7-7"/></svg>
+    </button>
+  </div>
+
+  <!-- Legenda das Fases (Canto Inferior Esquerdo) -->
+  <div class="absolute bottom-6 left-6 z-30 hidden md:flex items-center gap-4 bg-white/95 dark:bg-[#1E2B1D]/95 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-slate-200/90 dark:border-[#2D3E2C] shadow-md text-xs font-bold text-slate-700 dark:text-[#F7F9F7]">
+    <div class="flex items-center gap-1.5">
+      <span class="w-3 h-3 rounded-full bg-[#588048]"></span>
+      <span>Fase 1: Mentalidade</span>
+    </div>
+    <div class="flex items-center gap-1.5">
+      <span class="w-3 h-3 rounded-full bg-[#2D3E2C] dark:bg-[#E4FD97]"></span>
+      <span>Fase 2: Identidade</span>
+    </div>
+    <div class="flex items-center gap-1.5">
+      <span class="w-3 h-3 rounded-full bg-[#3B6E52]"></span>
+      <span>Fase 3: Conteúdo</span>
+    </div>
+    <div class="flex items-center gap-1.5">
+      <span class="w-3 h-3 rounded-full bg-[#FF5A26]"></span>
+      <span>Fase 4: Produção e Vendas</span>
+    </div>
+  </div>
+
+  <!-- ÁREA DO MAPA: SVG E NÓS DENTRO DO MESMO CONTAINER ESCALÁVEL -->
+  <div id="viewport" class="w-full h-full cursor-grab active:cursor-grabbing canvas-bg overflow-hidden relative">
+    <div id="worldLayer" style="position: absolute; top: 0; left: 0; width: 0; height: 0; transform-origin: 0 0; will-change: transform;">
+      <svg id="svgCanvas" style="position: absolute; top: 0; left: 0; width: 1px; height: 1px; overflow: visible; pointer-events: none; z-index: 10;"></svg>
+      <div id="nodesLayer" style="position: absolute; top: 0; left: 0; z-index: 20;"></div>
+    </div>
+  </div>
+
+  <!-- Painel Lateral de Detalhes do Nó (Slide-over Drawer) -->
+  <div id="detailDrawer" class="fixed inset-y-0 right-0 w-[460px] max-w-full bg-white dark:bg-[#1E2B1D] border-l-4 border-[#588048] shadow-2xl z-40 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col">
+    <div class="p-5 bg-[#2D3E2C] text-white flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <span id="drawerColorBadge" class="w-3.5 h-3.5 rounded-full bg-[#E4FD97]"></span>
+        <span id="drawerCategory" class="text-xs font-extrabold uppercase tracking-wider text-[#E4FD97]">Fase</span>
+      </div>
+      <button id="btnCloseDrawer" class="p-1.5 text-[#E4FD97] hover:text-white rounded-lg hover:bg-[#588048]/40 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    
+    <div class="p-6 overflow-y-auto flex-1 space-y-6 custom-scrollbar">
+      <div>
+        <h2 id="drawerTitle" class="text-lg font-extrabold text-[#2D3E2C] dark:text-white leading-snug"></h2>
+      </div>
+
+      <!-- SEÇÃO DE COMENTÁRIOS / DISCUSSÕES DO MINDMEISTER -->
+      <div id="drawerCommentsSection" class="space-y-3 hidden">
+        <div class="flex items-center justify-between">
+          <h3 class="text-xs font-extrabold text-[#588048] dark:text-[#E4FD97] uppercase tracking-wider flex items-center gap-1.5">
+            <span>💬</span>
+            <span>Discussões & Anotações do Mentor</span>
+          </h3>
+          <span id="drawerCommentsCountBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#588048] text-white"></span>
+        </div>
+        <div id="drawerCommentsList" class="space-y-2.5"></div>
+      </div>
+
+      <!-- SEÇÃO DE DIRETRIZES E EXERCÍCIOS -->
+      <div id="drawerDescSection" class="space-y-2">
+        <h3 class="text-xs font-extrabold text-[#588048] dark:text-[#E4FD97] uppercase tracking-wider">Roteiro, Exercício & Diretrizes</h3>
+        <div id="drawerDescription" class="text-sm font-medium text-slate-700 dark:text-slate-100 leading-relaxed bg-[#F8FAFC] dark:bg-[#141D14] p-4 rounded-xl border-l-4 border-[#588048] whitespace-pre-line shadow-sm"></div>
+      </div>
+
+      <!-- SEÇÃO DE TÓPICOS FILHOS -->
+      <div id="drawerChildrenSection" class="space-y-2.5">
+        <h3 class="text-xs font-extrabold text-[#588048] dark:text-[#E4FD97] uppercase tracking-wider">Tópicos Filhos (Clique para abrir)</h3>
+        <div id="drawerChildrenList" class="space-y-2"></div>
+      </div>
+    </div>
+
+    <div class="p-4 border-t border-slate-200 dark:border-[#2D3E2C] bg-slate-50 dark:bg-[#141D14] text-xs font-semibold text-slate-600 dark:text-[#A3B899] flex justify-between items-center">
+      <span>Pressione <b>Esc</b> para fechar</span>
+      <button id="btnFocusNode" class="px-3.5 py-1.5 rounded-lg bg-[#588048] text-white font-bold hover:bg-[#2D3E2C] transition-all shadow-sm">Centralizar este Nó</button>
+    </div>
+  </div>
+
+  <script>
+    const treeData = {"id": "4004658917", "title": "Construção de Autoridade Digital", "description": "", "color": "#2D3E2C", "phase": "Geral", "isCollapsed": false, "comments": [], "children": [{"id": "4004663080", "title": "Fase 01 - Fortalecimento Mental", "description": "", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": false, "comments": [{"id": 5618785, "text": "vai ser o fortalecimento Mental, a fase que eu preciso que a pessoa entenda a importância da produção de conteúdo, entender que, se ela quer resultado, vai fazer pra vida toda!"}, {"id": 5618787, "text": "Pode ser um único vídeo batendo nessa tecla!"}, {"id": 5618803, "text": "Live so Sobral 197, 285, 286, 331, 338"}, {"id": 5618852, "text": "A pessoa entende que producao de conteudo e um oficio, nao uma campanha. · Se quer resultado, vai fazer pra vida toda - nao por 3 meses de teste. · Alinhamento de expectativa: disciplina, volume, longo prazo. · Sem esse alicerce, tudo que vier nas proximas fases vai rachar na primeira dificuldade. Saida: Compromisso consciente com o projeto."}], "children": [{"id": "4004730695", "title": "Motivo 01", "description": "", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": true, "comments": [], "children": [{"id": "4004663420", "title": "Movimento 1 : Quebrar a ilusão do resultado rápido", "description": "A maioria das pessoas entra na produção de conteúdo com uma expectativa de campanha: faz por um tempo, vê resultado, decide se continua. Esse mindset garante abandono.\n\nVocê precisa quebrar isso antes de qualquer estratégia. A pergunta que abre essa conversa é direta: \"Você está disposto a fazer isso por 2 anos sem saber se vai dar certo?\"\n\nSe a resposta for hesitante, você já tem informação importante.", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "4004730774", "title": "Motivo 02", "description": "", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": true, "comments": [], "children": [{"id": "4004663453", "title": "Movimento 2 : Ancorar na identidade, não na motivação", "description": "Motivação oscila. Identidade sustenta.\n\nA virada que precisa acontecer é de \"eu vou fazer conteúdo\" para \"eu sou uma pessoa que produz conteúdo\". Parece sutil, mas muda tudo - porque identidade não negocia com o humor do dia.\n\nO Gymrats é o exemplo perfeito aqui. Ele não foi 365 dias porque estava animado todos os dias. Foi porque \"ir à academia\" virou parte de quem ele é. O projeto precisa da mesma transição.", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "4004730791", "title": "Motivo 03", "description": "", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": true, "comments": [], "children": [{"id": "4004663477", "title": "Movimento 3 : Mapear os inimigos reais da consistência", "description": "Antes de começar, você precisa saber o que vai tentar matar o projeto. Não de forma abstrata - de forma específica para aquela pessoa.\n\nAs perguntas certas aqui:\n\nO que te fez largar projetos parecidos antes?\n\nQuais são os dias ou situações em que você sabe que vai querer parar?\n\nO que precisaria acontecer para você continuar mesmo nesses dias?\n\nAs respostas viram o \"sistema de contenção\" que você monta junto com ela.", "color": "#588048", "phase": "Fase 01: Fortalecimento Mental", "isCollapsed": false, "comments": [], "children": []}]}]}, {"id": "4004663115", "title": "Fase 02 - Identidade e Perfil", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [{"id": 5618789, "text": "aqui a gente precisa entender quem é a pessoa, o oerfil dela, para na hora da produção de conteúdo, ficar tudo natural, e facilitar a fase 1, porque se é mais natural é mais facil, fica mais divertido. Também vamos precisar identificar a missão, promessa, e etc. qual desafio do perfil?"}, {"id": 5618858, "text": "Entender quem e a pessoa: como comunica, o que e natural, o que a faz travar.\n\n· Quanto mais natural o conteudo, mais facil de manter. Mais facil, mais sustentavel.\n\n· Definir missao, promessa central e o desafio especifico do perfil.\n\n· Construir o tom de voz, o posicionamento e a narrativa de origem.\n\nSaida: Tom de voz, posicionamento e promessa central definidos"}], "children": [{"id": "4005389572", "title": "Quem eu sou", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [{"id": 5826820, "text": "A missão desse módulo é uma só: encontrar a história verdadeira que vai fazer o cliente parar o dedo no scroll."}], "children": [{"id": "4004663494", "title": "Entrega 01", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [{"id": 5826821, "text": "*Objetivo: descobrir como você naturalmente organiza e transmite informação.*"}], "children": [{"id": "4004760413", "title": "Entrega 1 : Mapeamento de personalidade comunicativa", "description": "O processo não é perguntar como a pessoa comunica. É fazer ela falar e observar o padrão.\n\nFunciona assim: você pede pra ela te explicar algo que ela já domina - pode ser qualquer coisa, não precisa ser do mercado dela. Enquanto ela fala, você observa e anota:\n\nEla foi direto ao ponto ou construiu contexto antes?\n\nUsou exemplo real, dado, analogia ou história?\n\nO humor apareceu naturalmente ou ficou sério o tempo todo?\n\nQuando travou, o que fez? Voltou, acelerou, pediu confirmação?\n\nDepois você faz o mesmo com um assunto que ela não domina - pede pra ela tentar explicar assim mesmo. Aí você vê como ela lida com incerteza, que é onde o conteúdo vai testar ela com mais frequência.\n\nO que você está procurando: o padrão que se repete nos dois contextos. Esse padrão é a voz natural dela.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "4004663517", "title": "Entrega 02", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [{"id": 5826822, "text": "Objetivo: extrair a narrativa de origem - a razão genuína para ela ser ouvida.\n\n"}], "children": [{"id": "4004760462", "title": "Entrega 2 : Narrativa de origem", "description": "Aqui o processo é arqueológico. Você vai escavar até achar a história real, porque a primeira resposta quase sempre é a resposta bonita.\n\nComeça com perguntas abertas e vai afunilando:\n\nRodada 1 - abre o terreno:\n\n\"Como você chegou até aqui?\"\n\n\"Qual foi o momento que você percebeu que esse mercado era o seu?\"\n\nRodada 2 - busca a tensão:\n\n\"Teve algum momento que você pensou em não seguir nisso?\"\n\n\"Qual foi a coisa mais absurda que você viu acontecer nesse mercado?\"\n\n\"O que te indigna no jeito que isso é feito hoje?\"\n\nRodada 3 - conecta com o público:\n\n\"Se você pudesse voltar e avisar alguém antes de cometer um erro clássico, o que diria?\"\n\n\"Por que você especificamente deveria ser ouvido sobre isso, e não qualquer outro?\"\n\nA narrativa real está escondida nas respostas da Rodada 2. A indignação genuína, o caso que marcou, o absurdo que ela não consegue esquecer - isso é o material. Você pega isso e organiza na estrutura: contexto único → tensão ou aprendizado → conexão com o problema do público.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "4004663582", "title": "Entrega 03", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [{"id": 5826829, "text": "*Objetivo: encontrar a perspectiva única - o ângulo que só ela tem.*"}], "children": [{"id": "4004760685", "title": "Entrega 3 : Tom de voz", "description": "O processo aqui é comparativo. Você não define o tom no vácuo - você triangula por contraste.\n\nPasso 1 - referências positivas: pede 3 perfis ou pessoas que ela acompanha e admira. Para cada um pergunta: \"O que especificamente te prende nesse conteúdo?\"\n\nPasso 2 - referências negativas: pede 3 perfis que ela não supora ou que ela acha que fazem errado. Para cada um: \"O que especificamente te irrita ou afasta?\"\n\nPasso 3 - extrai os padrões: nas positivas, o que se repete vira o que o perfil vai ser. Nas negativas, o que se repete vira o que o perfil nunca vai ser. Isso gera uma lista de dois lados - é o DNA editorial.\n\nPasso 4 - calibra com os limites pessoais: pergunta diretamente \"Tem alguma postura ou tipo de conteúdo que você definitivamente não quer ter, independente de funcionar?\" Esses limites entram na lista do \"nunca vai ser\" e são inegociáveis.\n\nO que você entrega ao final: uma lista com 4 a 6 atributos do que o perfil é, e 4 a 6 do que ele nunca vai ser. Simples assim - mas esse documento vai guiar cada decisão editorial daqui pra frente.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "4004663550", "title": "Entrega 04", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [{"id": 5826827, "text": "*Objetivo: formular em uma frase o que o seguidor vai ganhar acompanhando esse perfil.*"}], "children": [{"id": "4004760581", "title": "Entrega 04 : Promessa central", "description": "O processo aqui é de destilação. Você vai coletar material bruto e reduzir até chegar em uma frase.\n\nPasso 1 - coleta: pergunte diretamente:\n\n\"O que você quer que as pessoas consigam fazer depois de te seguir por 6 meses?\"\n\n\"Qual problema você resolve que ninguém mais resolve do jeito que você resolve?\"\n\n\"Se um seguidor seu te mandasse uma mensagem agradecendo, o que você quer que ele dissesse?\"\n\nPasso 2 - filtra: pega todas as respostas e risca o que é genérico. \"Ajudar as pessoas\" sai. \"Entender plano de saúde\" sai. Fica só o que é específico e tem um inimigo embutido.\n\nPasso 3 - formula: monta a frase no modelo \"Eu ajudo [quem] a [resultado específico] sem [o inimigo / o problema que eles têm hoje].\" Não precisa usar exatamente esse template, mas os três elementos precisam estar lá.\n\nPasso 4 - testa: você lê a frase pra ela e pergunta \"Isso é você?\" Se ela hesitar, ainda não é. Refaz com o que ela corrigiu.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [], "children": []}]}]}, {"id": "4005389279", "title": "Produto", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [{"id": 5826819, "text": "Aqui a pessoa para de enxergar o produto como “plano de saúde” e começa a enxergar a transformação que entrega.\n\nPorque o cliente não compra plano. Ele compra paz, proteção, segurança, previsibilidade, acesso, cuidado com a família e redução de risco."}], "children": [{"id": "-2", "title": "Entrega 01", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [], "children": [{"id": "-46", "title": "Exercício 1: O que você realmente vende (Produto Visível vs. Produto Invisível)", "description": "Objetivo: Fazer a pessoa parar de vender a apólice ou a ferramenta técnica e entender a transformação real que o cliente compra.\n\nProduto Visível: O que está no contrato ou na proposta técnica (exemplo: plano de saúde empresarial coparticipativo, consultoria financeira, seguro de vida resgatável).\n\nProduto Invisível: O que o cliente de fato compra na cabeça dele (exemplo: a certeza de que a filha vai ser atendida no melhor hospital da cidade sem falir a família, previsibilidade no fluxo de caixa da empresa, fim da dor de cabeça com reajustes abusivos).\n\nEntrega do exercício:\n\nA definição técnica em uma linha.\n\nA definição emocional em uma linha (o alívio ou ganho real). Essa frase vira munição direta para vídeos e anúncios.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "-10", "title": "Entrega 02", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [], "children": [{"id": "-64", "title": "Exercício 2: Para quem você vende (O Cliente Real, Dores e Travas de Venda)", "description": "Objetivo: Em vez de criar uma persona fictícia de agência de publicidade, mapear o cliente de carne e osso com quem a pessoa já fecha negócio, integrando dores, desejos e objeções em um único lugar.\n\nPasso A (O Perfil Real): Quem é o cliente ideal da vida real? (Exemplo: dono de pequena e média empresa de 30 a 50 anos, mães com filhos pequenos, profissionais liberais).\n\nPasso B (Dores e Desejos): O que tira o sono desse cliente em relação à saúde e dinheiro? O que ele sonha em resolver?\n\nPasso C (O que trava a venda / Objeções): Quais são as 3 a 5 frases clássicas que esse cliente fala antes de travar ou recusar o fechamento? (Exemplo: \"está muito caro\", \"plano de saúde é tudo igual\", \"nunca fico doente\", \"vou ver com a minha esposa\").\n\nEntrega do exercício: Um raio-x compacto do cliente em um único parágrafo + a lista das 5 principais objeções que vão alimentar diretamente a criação de conteúdo da Fase 03.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "-35", "title": "Entrega BÔNUS", "description": "", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": true, "comments": [], "children": [{"id": "-73", "title": "Exercício 3 [Avançado e Opcional]: O Diferencial do Processo (Semente de Metodologia)", "description": "Status: Opcional. Se a pessoa estiver começando, esse exercício é pulado sem nenhum prejuízo.\n\nObjetivo: Para quem já é mais experiente ou já tem um formato de atendimento maduro, dar nome às etapas do atendimento para não parecer apenas mais um vendedor de balcão.\n\nComo funciona: Mapear de 3 a 4 passos do processo de atendimento da pessoa (exemplo: 1. Diagnóstico da apólice atual; 2. Filtro de rede e custos; 3. Implantação assistida; 4. Suporte pós-venda).\n\nEntrega do exercício: O nome do processo e a sequência de passos que ela segue para cuidar do cliente.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}]}, {"id": "4005388183", "title": "Presença Digital", "description": "Definição do estilo comunicativo, postura diante da câmera e trilha de exercícios práticos para destravar a gravação de vídeos.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": [{"id": "presenca-diag", "title": "1. Diagnóstico da Presença (Mentoria)", "description": "Etapa diagnóstica usada na consultoria e mentoria individual para mapear o comportamento natural da pessoa e destravar a autenticidade na comunicação.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": [{"id": "presenca-estilo", "title": "Estilo Natural de Fala", "description": "Observar a velocidade, tom, nível de energia e humor natural da pessoa (se é mais calma, didática, incisiva ou bem-humorada). Identificar o padrão autêntico para nunca forçar um personagem artificial.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}, {"id": "presenca-formato", "title": "Formato Ideal de Gravação", "description": "Identificar se a pessoa se sente confortável falando sozinha para a lente do celular ou se rende muito mais no formato de bate-papo e entrevista guiada (onde alguém faz perguntas e ela responde conversando).", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}, {"id": "presenca-manifesto", "title": "Semente do Manifesto", "description": "Mapear as 3 maiores indignações e convicções fortes que a pessoa defende no mercado (o que a concorrência faz que ela não aceita). Essa é a matéria-prima para o vídeo fixado principal do perfil.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "presenca-exercicios", "title": "2. Exercícios para Começar a Gravar (Infoproduto)", "description": "Trilha prática passo a passo para o aluno destravar em casa por conta própria, perdendo a vergonha e dominando o básico que gera qualidade.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": [{"id": "ex-ajustes-8020", "title": "Exercício 1: Ajustes dos 80/20 (Limpar a Lente e Luz)", "description": "Os ajustes simples que transformam 80% da qualidade visual do vídeo antes de apertar o REC:\n\n1. Limpar a lente da câmera antes de qualquer gravação (remove a gordura dos dedos que deixa o vídeo embaçado e com cara de amador).\n2. Luz sempre na frente do rosto (janela ou luminária), nunca atrás.\n3. Celular na altura dos olhos e olhar direto no pontinho da lente, não para a própria imagem na tela.\n4. Áudio próximo e em ambiente sem eco.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}, {"id": "ex-treino-camera", "title": "Exercício 2: Treino de Câmera Sem Publicar", "description": "Missão: Tirar o peso do julgamento público.\n\nAgora que a imagem está nítida e bem iluminada, o aluno grava 60 segundos respondendo a uma pergunta simples sobre a profissão e guarda o vídeo apenas para si.\n\nO objetivo é quebrar a trava inicial e acostumar o cérebro a se ver e se ouvir na tela sem vergonha e sem pressão externa.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}, {"id": "ex-3-estruturas", "title": "Exercício 3: As 3 Estruturas que Resolvem Qualquer Vídeo", "description": "Três modelos práticos para estruturar o raciocínio e nunca travar sem saber o que falar:\n\nEstrutura 1: Problema + Causa + Solução prática.\nEstrutura 2: História real + Lição aprendida + Aplicação para o seguidor.\nEstrutura 3: Afirmação forte + Prova ou fato + Convite para ação.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}, {"id": "ex-roteiro-60s", "title": "Exercício 4: O Roteiro de 60 Segundos", "description": "O primeiro vídeo curto oficial para postar no feed ou reels.\n\nEscolher uma das 3 estruturas acima, abrir com um gancho de impacto nos primeiros 3 segundos e entregar a solução prática em menos de 1 minuto.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}]}, {"id": "4089413646", "title": "Construção de Arquétipos", "description": "O 4º elemento da identidade. A definição do estilo de posicionamento a partir da Matriz de Arquétipos de Jung adaptada ao mercado digital, seguida pela aplicação prática e simplificada no perfil.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": [{"id": "arq-matriz", "title": "1. Matriz de Posicionamento e Arquétipos", "description": "Guia conceitual completo baseado nos 12 Arquétipos de Jung adaptados para o branding digital, organizados pelas 4 Grandes Motivações Humanas:\n\n1. Ordem e Controle:\n- O Governante: Liderança, padrões de excelência e diretrizes de mercado.\n- O Criador: Inovação, metodologia autoral e estética refinada.\n- O Cuidador: Acolhimento, proteção, antecipação de riscos e suporte seguro.\n\n2. Conexão e Pertencimento:\n- O Amigo (Homem Comum): Proximidade, honestidade e conversa de igual para igual.\n- O Amante: Paixão pelo ofício, relacionamento próximo e encantamento.\n- O Bobo da Corte: Humor inteligente, leveza e quebra de tabus com ironia refinada.\n\n3. Conhecimento e Liberdade:\n- O Sábio: Clareza técnica, análise de dados e busca pela verdade fundamentada.\n- O Explorador: Curiosidade, busca por novas soluções e atalhos testados.\n- O Inocente: Simplicidade, otimismo, ética e transparência cristalina.\n\n4. Resultados e Mestria:\n- O Herói: Superação, disciplina, coragem e resultados comprovados.\n- O Rebelde: Ruptura com o status quo, combate a vícios e denúncia de pegadinhas do nicho.\n- O Mago: Transformação profunda, visão estratégica e revelação de bastidores.\n\nEstratégia de Combinação (Dominante + Suporte):\nNenhum perfil forte sustenta um arquétipo raso. Combinamos o arquétipo primário com um de suporte (ex: Sábio + Rebelde para desmascarar pegadinhas com dados técnicos irrefutáveis; Governante + Amigo para líderes acessíveis; Sábio + Herói em Construção para profissionais em ascensão que compartilham os bastidores da jornada).", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}, {"id": "arq-aplicacao-pratica", "title": "2. Aplicação Simplificada e Prática", "description": "A implementação sem complicação teórica:\n\nComo funciona na Mentoria ou no Infoproduto:\nCruzamos os 3 pilares anteriores (Quem Sou Eu + Produto + Presença Digital) para carimbar o arquétipo dominante da pessoa e traduzir em 3 pontos imediatos:\n\n1. Foto e Estética do Perfil: O enquadramento, cores e postura que transmitem a energia do arquétipo escolhido.\n2. Headline da Bio: A fórmula de promessa e autoridade alinhada ao tom (didático, combativo, seguro ou executivo).\n3. Gancho dos Vídeos: O jeito único de abrir os primeiros 3 segundos dos vídeos na câmera, mantendo total coerência com quem a pessoa é na vida real.", "color": "#2D3E2C", "phase": "Fase 02: Identidade e Perfil", "isCollapsed": false, "comments": [], "children": []}]}]}, {"id": "4004663131", "title": "Fase 03 - Estratégia de Conteúdo", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [{"id": 5618790, "text": "identificar a persona, dores e desejos, inimigo em comum, pilares da produção de conteúdo. Também vamos determinar os formatos que serão usados, volume de produção de conteúdo, linha editorial e etc."}, {"id": 5618859, "text": "Identificar a persona: quem e o cliente ideal, quais sao suas dores e desejos. · Definir o inimigo em comum - o problema que une o conteudo e o publico. · Estabelecer os pilares editoriais e os formatos que serao usados. · Determinar volume de producao, frequencia e linha editorial. Saida: Plano de conteudo pronto para executar"}], "children": [{"id": "4005389128", "title": "Persona", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4005388410", "title": "Estudo de como fazer conteúdo", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": [{"id": "4005405965", "title": "Narrativa - direcionamento dos conteúdos", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": [{"id": "4012006035", "title": "Linha Editorial", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": [{"id": "4012004496", "title": "Conteúdo Rotina", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": [{"id": "4012004853", "title": "Qual foi o atrativo do vídeo", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}]}, {"id": "4012004465", "title": "Conteúdo preparado", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": [{"id": "4012004538", "title": "Objetivo desse vídeo", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}]}]}, {"id": "4012775166", "title": "Criar uma IA com a Persona e a ID da Autoridade para ajudar a fazer conteúdo.", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}]}]}, {"id": "4005388632", "title": "Como a plataforma trabalha", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": [{"id": "4006090051", "title": "Como escolher a plataforma certa?", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4005388779", "title": "Algoritmo", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4005388846", "title": "Peso das atividades de engajamento", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4005550961", "title": "Inbound passivo e ativo", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935098", "title": "Instagram", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": true, "comments": [], "children": [{"id": "4010935132", "title": "@", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935147", "title": "Nome", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935172", "title": "Destaques", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935239", "title": "Fixados", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935356", "title": "Foto do Perfil", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935412", "title": "Categoria", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}, {"id": "4010935156", "title": "Bio", "description": "", "color": "#3B6E52", "phase": "Fase 03: Estratégia de Conteúdo", "isCollapsed": false, "comments": [], "children": []}]}]}]}, {"id": "4004663161", "title": "Fase 04 - Produção e Vendas", "description": "", "color": "#FF5A26", "phase": "Fase 04: Produção e Vendas", "isCollapsed": false, "comments": [{"id": 5618792, "text": "produção de anúncios, vendas outbound e material para fortalecimento da produção de conteúdo e da venda, como depoimentos, etc."}, {"id": 5618860, "text": "Producao de anuncios e estrutura de vendas outbound. · · · Materiais de fortalecimento: depoimentos, provas sociais, cases reais. Tudo que sustenta a venda e amplifica o que o conteudo organico ja construiu. Ativar a maquina de geracao de leads de forma estruturada. Saida: Maquina de geracao de leads ativa"}], "children": [{"id": "4006358222", "title": "Meta ads", "description": "", "color": "#FF5A26", "phase": "Fase 04: Produção e Vendas", "isCollapsed": false, "comments": [], "children": [{"id": "4006358228", "title": "Campanha Hiper Simples", "description": "", "color": "#FF5A26", "phase": "Fase 04: Produção e Vendas", "isCollapsed": false, "comments": [], "children": [{"id": "4006358226", "title": "Gravação de Anúncios", "description": "", "color": "#FF5A26", "phase": "Fase 04: Produção e Vendas", "isCollapsed": false, "comments": [], "children": []}]}]}]}]};
+    const crossConnections = [
+      {"id": "conn-quemsou-narrativa", "fromId": "4005389572", "toId": "4005405965", "label": "Identidade + Voz alimentam a Narrativa", "color": "#FF5A26"},
+      {"id": "conn-persona-narrativa", "fromId": "4005389128", "toId": "4005405965", "label": "Dores da Persona direcionam a Narrativa", "color": "#FF5A26"},
+      {"id": "conn-persona-produto-entrega2", "fromId": "4005389128", "toId": "-10", "label": "Persona detalha Para Quem Você Vende", "color": "#FF5A26"}
+    ];
+
+    const state = {
+      zoom: 0.85,
+      panX: 80,
+      panY: window.innerHeight / 2,
+      isDragging: false,
+      startX: 0,
+      startY: 0,
+      searchQuery: '',
+      selectedNodeId: null,
+      showCrossConnections: true,
+      tree: treeData
+    };
+
+    const viewport = document.getElementById('viewport');
+    const worldLayer = document.getElementById('worldLayer');
+    const svgCanvas = document.getElementById('svgCanvas');
+    const nodesLayer = document.getElementById('nodesLayer');
+    const detailDrawer = document.getElementById('detailDrawer');
+    const zoomText = document.getElementById('zoomLevelText');
+    const nodeCounter = document.getElementById('nodeCounter');
+    const commentsTotalBadge = document.getElementById('commentsTotalBadge');
+
+    const NODE_WIDTH = 275;
+    const HORIZONTAL_GAP = 85;
+
+    function updateTransform() {
+      worldLayer.style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.zoom})`;
+      zoomText.innerText = Math.round(state.zoom * 100) + '%';
+    }
+
+    function measureTree(node, depth = 0) {
+      const hasChildren = node.children && node.children.length > 0;
+      const ownHeight = node._height || 54;
+
+      if (!hasChildren || node.isCollapsed) {
+        node._subtreeHeight = ownHeight;
+        return;
+      }
+
+      const vGap = depth === 0 ? 42 : (depth === 1 ? 26 : 16);
+
+      let childrenTotalHeight = 0;
+      node.children.forEach((child, idx) => {
+        measureTree(child, depth + 1);
+        childrenTotalHeight += child._subtreeHeight;
+        if (idx > 0) childrenTotalHeight += vGap;
+      });
+
+      node._subtreeHeight = Math.max(ownHeight, childrenTotalHeight);
+    }
+
+    function layoutTree(node, startX, centerY, depth = 0) {
+      node._x = startX;
+      node._y = centerY;
+
+      const hasChildren = node.children && node.children.length > 0;
+      if (!hasChildren || node.isCollapsed) return;
+
+      const vGap = depth === 0 ? 42 : (depth === 1 ? 26 : 16);
+
+      let totalChildrenSpan = 0;
+      node.children.forEach((child, idx) => {
+        totalChildrenSpan += child._subtreeHeight;
+        if (idx > 0) totalChildrenSpan += vGap;
+      });
+
+      let currentTopY = centerY - (totalChildrenSpan / 2);
+      const nextX = startX + (node._width || NODE_WIDTH) + HORIZONTAL_GAP;
+
+      node.children.forEach(child => {
+        const childCenterY = currentTopY + (child._subtreeHeight / 2);
+        layoutTree(child, nextX, childCenterY, depth + 1);
+        currentTopY += child._subtreeHeight + vGap;
+      });
+    }
+
+    function render() {
+      nodesLayer.innerHTML = '';
+      svgCanvas.innerHTML = '';
+
+      const connections = [];
+      const nodesToRender = [];
+      const visibleNodeMap = new Map();
+
+      let totalCount = 0;
+      let totalComments = 0;
+      function countAll(n) {
+        totalCount++;
+        if (n.comments) totalComments += n.comments.length;
+        if (n.children) n.children.forEach(countAll);
+      }
+      countAll(state.tree);
+      nodeCounter.innerText = `${totalCount} nós`;
+      commentsTotalBadge.innerText = `💬 ${totalComments} anotações`;
+
+      function collectAndMount(node, parent = null, depth = 0) {
+        node._depth = depth;
+        nodesToRender.push(node);
+        visibleNodeMap.set(node.id, node);
+
+        const el = createNodeElement(node);
+        node._el = el;
+        nodesLayer.appendChild(el);
+
+        if (parent) {
+          connections.push({
+            from: parent,
+            to: node,
+            color: node.color || parent.color || '#588048'
+          });
+        }
+
+        if (node.children && !node.isCollapsed) {
+          node.children.forEach(c => collectAndMount(c, node, depth + 1));
+        }
+      }
+      collectAndMount(state.tree);
+
+      nodesToRender.forEach(node => {
+        node._width = node._el.offsetWidth || NODE_WIDTH;
+        node._height = node._el.offsetHeight || 54;
+      });
+
+      measureTree(state.tree, 0);
+      layoutTree(state.tree, 0, 0, 0);
+
+      nodesToRender.forEach(node => {
+        node._el.style.left = `${node._x}px`;
+        node._el.style.top = `${node._y - (node._height / 2)}px`;
+      });
+
+      const isDark = document.documentElement.classList.contains('dark');
+      let svgHtml = `
+        <defs>
+          <marker id="crossArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#FF5A26" />
+          </marker>
+        </defs>
+      `;
+
+      connections.forEach(conn => {
+        const x1 = conn.from._x + conn.from._width;
+        const y1 = conn.from._y;
+        const x2 = conn.to._x;
+        const y2 = conn.to._y;
+
+        const dx = (x2 - x1) * 0.52;
+        const pathData = `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`;
+        const strokeColor = (isDark && conn.color === '#2D3E2C') ? '#86B374' : conn.color;
+        svgHtml += `<path d="${pathData}" fill="none" stroke="${strokeColor}" stroke-width="2.4" stroke-opacity="0.75" stroke-linecap="round"/>`;
+      });
+
+      // Mapear todos os nós para resolução inteligente de conexões entre ramos recolhidos
+      const nodeMapAll = new Map();
+      function indexAll(n, parent = null) {
+        n._parent = parent;
+        nodeMapAll.set(String(n.id), n);
+        if (n.children) n.children.forEach(c => indexAll(c, n));
+      }
+      indexAll(state.tree);
+
+      function resolveVisible(id) {
+        let n = nodeMapAll.get(String(id));
+        while (n) {
+          if (visibleNodeMap.has(String(n.id))) return visibleNodeMap.get(String(n.id));
+          n = n._parent;
+        }
+        return null;
+      }
+
+      if (state.showCrossConnections) {
+        crossConnections.forEach(c => {
+          const fromNode = resolveVisible(c.fromId);
+          const toNode = resolveVisible(c.toId);
+          if (fromNode && toNode && fromNode !== toNode) {
+            let x1, y1, x2, y2, pathData;
+
+            if (toNode._x >= fromNode._x + fromNode._width - 30) {
+              // Conexão Esquerda para Direita
+              x1 = fromNode._x + fromNode._width;
+              y1 = fromNode._y;
+              x2 = toNode._x;
+              y2 = toNode._y;
+              const dx = Math.max(70, (x2 - x1) * 0.5);
+              pathData = `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`;
+            } else if (fromNode._x >= toNode._x + toNode._width - 30) {
+              // Conexão Direita para Esquerda
+              x1 = fromNode._x;
+              y1 = fromNode._y;
+              x2 = toNode._x + toNode._width;
+              y2 = toNode._y;
+              const dx = Math.max(70, (x1 - x2) * 0.5);
+              pathData = `M ${x1} ${y1} C ${x1 - dx} ${y1}, ${x2 + dx} ${y2}, ${x2} ${y2}`;
+            } else {
+              // Na mesma coluna (faz uma curva elegante contornando pela direita)
+              x1 = fromNode._x + fromNode._width;
+              y1 = fromNode._y;
+              x2 = toNode._x + toNode._width;
+              y2 = toNode._y;
+              const loopDx = 85;
+              const dy = (y2 - y1) * 0.25;
+              pathData = `M ${x1} ${y1} C ${x1 + loopDx} ${y1 + dy}, ${x2 + loopDx} ${y2 - dy}, ${x2} ${y2}`;
+            }
+
+            svgHtml += `<path d="${pathData}" fill="none" stroke="#FF5A26" stroke-width="2.6" stroke-dasharray="7,5" stroke-opacity="0.95" marker-end="url(#crossArrow)"/>`;
+          }
+        });
+      }
+
+      svgCanvas.innerHTML = svgHtml;
+      updateTransform();
+    }
+
+    function createNodeElement(node) {
+      const isRoot = node.id === state.tree.id;
+      const isSelected = state.selectedNodeId === node.id;
+      const hasChildren = node.children && node.children.length > 0;
+      const hasComments = node.comments && node.comments.length > 0;
+      const isMatch = state.searchQuery && (
+        node.title.toLowerCase().includes(state.searchQuery.toLowerCase()) ||
+        (node.description && node.description.toLowerCase().includes(state.searchQuery.toLowerCase())) ||
+        (node.comments && node.comments.some(c => c.text.toLowerCase().includes(state.searchQuery.toLowerCase())))
+      );
+
+      const el = document.createElement('div');
+      el.id = `node-${node.id}`;
+      el.className = `node-card ${isRoot ? 'node-root' : ''} ${
+        isSelected ? 'ring-2 ring-[#FF5A26]' : ''
+      }`;
+
+      if (isRoot) {
+        el.className += ' bg-[#2D3E2C] text-white border-2 border-[#588048]';
+      } else if (isMatch) {
+        el.className += ' bg-[#E4FD97] text-[#2D3E2C] border-2 border-[#2D3E2C]';
+      } else {
+        el.className += ' bg-white dark:bg-[#1E2B1D] border border-slate-200/90 dark:border-[#354A33] text-slate-800 dark:text-slate-100 hover:border-[#588048]';
+        el.style.borderLeftWidth = '5px';
+        el.style.borderLeftColor = node.color || '#588048';
+      }
+
+      const leftCol = document.createElement('div');
+      leftCol.className = 'flex flex-col overflow-hidden flex-1';
+
+      const titleSpan = document.createElement('span');
+      titleSpan.className = `node-title ${isRoot ? 'text-white' : ''}`;
+      titleSpan.innerText = node.title;
+      titleSpan.title = node.title;
+      leftCol.appendChild(titleSpan);
+
+      // Rodapé do nó com badges de Discussão e Roteiro
+      const badgesRow = document.createElement('div');
+      badgesRow.className = 'flex items-center gap-1.5 mt-1 flex-wrap';
+
+      if (hasComments) {
+        const commentBadge = document.createElement('span');
+        commentBadge.className = 'text-[9.5px] font-extrabold px-1.5 py-0.5 rounded-md bg-[#588048]/15 text-[#588048] dark:bg-[#E4FD97]/20 dark:text-[#E4FD97] border border-[#588048]/30 flex items-center gap-1';
+        commentBadge.innerHTML = `💬 ${node.comments.length} ${node.comments.length > 1 ? 'discussões' : 'discussão'}`;
+        badgesRow.appendChild(commentBadge);
+      }
+
+      if (node.description && node.description.trim() && !isRoot) {
+        const badgeNote = document.createElement('span');
+        badgeNote.className = 'text-[9.5px] font-semibold text-slate-500 dark:text-slate-400 flex items-center gap-0.5';
+        badgeNote.innerHTML = '📄 Detalhes';
+        badgesRow.appendChild(badgeNote);
+      }
+
+      if (badgesRow.children.length > 0) {
+        leftCol.appendChild(badgesRow);
+      }
+
+      el.appendChild(leftCol);
+
+      if (hasChildren) {
+        const toggleBadge = document.createElement('button');
+        if (node.isCollapsed) {
+          toggleBadge.className = 'text-[11px] font-extrabold px-2.5 py-0.5 rounded-full flex items-center justify-center transition-transform hover:scale-105 shrink-0 bg-[#E4FD97] text-[#2D3E2C] border border-[#2D3E2C]/20 shadow-sm';
+          toggleBadge.innerHTML = `+${node.children.length}`;
+          toggleBadge.title = `Expandir ${node.children.length} sub-tópicos`;
+        } else {
+          toggleBadge.className = `text-xs font-extrabold w-6 h-6 rounded-full flex items-center justify-center transition-transform hover:scale-105 shrink-0 ${
+            isRoot 
+              ? 'bg-[#588048] text-white' 
+              : 'bg-slate-100 dark:bg-[#141D14] text-[#2D3E2C] dark:text-[#E4FD97] border border-slate-200 dark:border-[#354A33]'
+          }`;
+          toggleBadge.innerHTML = '−';
+          toggleBadge.title = 'Recolher ramificação';
+        }
+
+        toggleBadge.addEventListener('click', (e) => {
+          e.stopPropagation();
+          node.isCollapsed = !node.isCollapsed;
+          render();
+        });
+
+        el.appendChild(toggleBadge);
+      }
+
+      el.addEventListener('click', () => {
+        selectNode(node);
+      });
+
+      return el;
+    }
+
+    function selectNode(node) {
+      state.selectedNodeId = node.id;
+      document.getElementById('drawerTitle').innerText = node.title;
+      document.getElementById('drawerCategory').innerText = node.phase || 'Estrutura Geral';
+      document.getElementById('drawerColorBadge').style.backgroundColor = node.color || '#E4FD97';
+      
+      // Renderizar comentários da discussão
+      const commentsSec = document.getElementById('drawerCommentsSection');
+      const commentsList = document.getElementById('drawerCommentsList');
+      const commentsBadge = document.getElementById('drawerCommentsCountBadge');
+      commentsList.innerHTML = '';
+
+      if (node.comments && node.comments.length > 0) {
+        commentsSec.classList.remove('hidden');
+        commentsBadge.innerText = `${node.comments.length} ${node.comments.length > 1 ? 'itens' : 'item'}`;
+        node.comments.forEach((c, idx) => {
+          const card = document.createElement('div');
+          card.className = 'p-3.5 rounded-xl bg-[#588048]/10 dark:bg-[#2D3E2C]/60 border border-[#588048]/30 text-xs font-medium text-slate-800 dark:text-slate-100 leading-relaxed shadow-sm';
+          card.innerHTML = `
+            <div class="flex items-center gap-1.5 text-[10px] font-extrabold text-[#588048] dark:text-[#E4FD97] uppercase tracking-wider mb-1.5">
+              <span>💬</span>
+              <span>Anotação de Direcionamento #${idx + 1}</span>
+            </div>
+            <div class="whitespace-pre-line text-slate-700 dark:text-slate-200">${c.text}</div>
+          `;
+          commentsList.appendChild(card);
+        });
+      } else {
+        commentsSec.classList.add('hidden');
+      }
+
+      // Renderizar diretrizes e exercícios
+      const descEl = document.getElementById('drawerDescription');
+      const descSec = document.getElementById('drawerDescSection');
+      if (node.description && node.description.trim()) {
+        descEl.innerText = node.description;
+        descSec.classList.remove('hidden');
+      } else {
+        descSec.classList.add('hidden');
+      }
+
+      // Renderizar filhos navegáveis
+      const childrenList = document.getElementById('drawerChildrenList');
+      const childSec = document.getElementById('drawerChildrenSection');
+      childrenList.innerHTML = '';
+      if (node.children && node.children.length > 0) {
+        childSec.classList.remove('hidden');
+        node.children.forEach(c => {
+          const item = document.createElement('div');
+          item.className = 'text-xs font-bold p-3 rounded-xl bg-slate-50 dark:bg-[#141D14] border border-slate-200 dark:border-[#2D3E2C] flex items-center justify-between gap-2 cursor-pointer hover:bg-[#E4FD97] hover:text-[#2D3E2C] text-slate-800 dark:text-slate-100 transition-colors';
+          const hasC = c.comments && c.comments.length > 0;
+          item.innerHTML = `
+            <div class="flex items-center gap-2.5 overflow-hidden">
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color: ${c.color || node.color}"></span>
+              <span class="truncate">${c.title}</span>
+              ${hasC ? `<span class="text-[9px] bg-[#588048] text-white px-1.5 py-0.2 rounded-full shrink-0">💬 ${c.comments.length}</span>` : ''}
+            </div>
+            <span class="text-[10px] opacity-70 shrink-0">Abrir →</span>
+          `;
+          item.addEventListener('click', () => {
+            node.isCollapsed = false;
+            render();
+            selectNode(c);
+          });
+          childrenList.appendChild(item);
+        });
+      } else {
+        childSec.classList.add('hidden');
+      }
+
+      detailDrawer.classList.remove('translate-x-full');
+      render();
+    }
+
+    function fitTreeToScreen() {
+      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      function bounds(n) {
+        if (typeof n._x === 'number' && typeof n._y === 'number') {
+          minX = Math.min(minX, n._x);
+          maxX = Math.max(maxX, n._x + (n._width || NODE_WIDTH));
+          minY = Math.min(minY, n._y - (n._height || 54) / 2);
+          maxY = Math.max(maxY, n._y + (n._height || 54) / 2);
+        }
+        if (n.children && !n.isCollapsed) {
+          n.children.forEach(bounds);
+        }
+      }
+      bounds(state.tree);
+
+      const treeW = Math.max(400, maxX - minX);
+      const treeH = Math.max(300, maxY - minY);
+      const padX = 120;
+      const padY = 160;
+
+      const scaleX = (window.innerWidth - padX) / treeW;
+      const scaleY = (window.innerHeight - padY) / treeH;
+      state.zoom = Math.min(Math.max(Math.min(scaleX, scaleY), 0.25), 1.05);
+
+      const centerX = (minX + maxX) / 2;
+      const centerY = (minY + maxY) / 2;
+      state.panX = (window.innerWidth / 2) - (centerX * state.zoom);
+      state.panY = (window.innerHeight / 2) - (centerY * state.zoom) + 20;
+      updateTransform();
+    }
+
+    document.getElementById('btnCloseDrawer').addEventListener('click', () => {
+      detailDrawer.classList.add('translate-x-full');
+      state.selectedNodeId = null;
+      render();
+    });
+
+    document.getElementById('btnFocusNode').addEventListener('click', () => {
+      function findNode(n, id) {
+        if (n.id === id) return n;
+        if (n.children) {
+          for (let c of n.children) {
+            const found = findNode(c, id);
+            if (found) return found;
+          }
+        }
+        return null;
+      }
+      const node = findNode(state.tree, state.selectedNodeId);
+      if (node) {
+        state.zoom = 1;
+        state.panX = (window.innerWidth / 2) - ((node._x + NODE_WIDTH / 2) * state.zoom) - 120;
+        state.panY = (window.innerHeight / 2) - (node._y * state.zoom);
+        updateTransform();
+      }
+    });
+
+    viewport.addEventListener('mousedown', (e) => {
+      if (e.target.closest('.node-card')) return;
+      state.isDragging = true;
+      state.startX = e.clientX - state.panX;
+      state.startY = e.clientY - state.panY;
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!state.isDragging) return;
+      state.panX = e.clientX - state.startX;
+      state.panY = e.clientY - state.startY;
+      updateTransform();
+    });
+
+    window.addEventListener('mouseup', () => {
+      state.isDragging = false;
+    });
+
+    viewport.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const zoomFactor = 1.1;
+      const mouseX = e.clientX;
+      const mouseY = e.clientY;
+
+      const oldZoom = state.zoom;
+      let newZoom = e.deltaY < 0 ? oldZoom * zoomFactor : oldZoom / zoomFactor;
+      newZoom = Math.min(Math.max(0.2, newZoom), 2.5);
+
+      state.panX = mouseX - (mouseX - state.panX) * (newZoom / oldZoom);
+      state.panY = mouseY - (mouseY - state.panY) * (newZoom / oldZoom);
+      state.zoom = newZoom;
+
+      updateTransform();
+    }, { passive: false });
+
+    document.getElementById('btnZoomIn').addEventListener('click', () => {
+      const cx = window.innerWidth / 2;
+      const cy = window.innerHeight / 2;
+      const oldZoom = state.zoom;
+      const newZoom = Math.min(oldZoom * 1.2, 2.5);
+      state.panX = cx - (cx - state.panX) * (newZoom / oldZoom);
+      state.panY = cy - (cy - state.panY) * (newZoom / oldZoom);
+      state.zoom = newZoom;
+      updateTransform();
+    });
+
+    document.getElementById('btnZoomOut').addEventListener('click', () => {
+      const cx = window.innerWidth / 2;
+      const cy = window.innerHeight / 2;
+      const oldZoom = state.zoom;
+      const newZoom = Math.max(oldZoom / 1.2, 0.2);
+      state.panX = cx - (cx - state.panX) * (newZoom / oldZoom);
+      state.panY = cy - (cy - state.panY) * (newZoom / oldZoom);
+      state.zoom = newZoom;
+      updateTransform();
+    });
+
+    document.getElementById('btnFitView').addEventListener('click', () => {
+      fitTreeToScreen();
+    });
+
+    function setAllCollapse(node, collapsed) {
+      if (node.id !== state.tree.id) {
+        node.isCollapsed = collapsed;
+      }
+      if (node.children) {
+        node.children.forEach(c => setAllCollapse(c, collapsed));
+      }
+    }
+
+    document.getElementById('btnExpandAll').addEventListener('click', () => {
+      setAllCollapse(state.tree, false);
+      render();
+      fitTreeToScreen();
+    });
+
+    document.getElementById('btnCollapseAll').addEventListener('click', () => {
+      state.tree.isCollapsed = false;
+      state.tree.children.forEach(fase => {
+        fase.isCollapsed = false;
+        if (fase.children) {
+          fase.children.forEach(sub => setAllCollapse(sub, true));
+          fase.children.forEach(sub => { sub.isCollapsed = true; });
+        }
+      });
+      render();
+      fitTreeToScreen();
+    });
+
+    const btnToggleCross = document.getElementById('btnToggleCross');
+    btnToggleCross.addEventListener('click', () => {
+      state.showCrossConnections = !state.showCrossConnections;
+      btnToggleCross.innerHTML = `<span>⤹ Setas de Narrativa: ${state.showCrossConnections ? 'ON' : 'OFF'}</span>`;
+      btnToggleCross.classList.toggle('opacity-50', !state.showCrossConnections);
+      render();
+    });
+
+    const searchInput = document.getElementById('searchInput');
+    const btnClearSearch = document.getElementById('btnClearSearch');
+
+    searchInput.addEventListener('input', (e) => {
+      state.searchQuery = e.target.value.trim();
+      btnClearSearch.classList.toggle('hidden', !state.searchQuery);
+      
+      if (state.searchQuery) {
+        function checkAndExpand(node) {
+          let hasMatch = node.title.toLowerCase().includes(state.searchQuery.toLowerCase()) ||
+            (node.description && node.description.toLowerCase().includes(state.searchQuery.toLowerCase())) ||
+            (node.comments && node.comments.some(c => c.text.toLowerCase().includes(state.searchQuery.toLowerCase())));
+          if (node.children) {
+            node.children.forEach(c => {
+              if (checkAndExpand(c)) hasMatch = true;
+            });
+          }
+          if (hasMatch && node.children) {
+            node.isCollapsed = false;
+          }
+          return hasMatch;
+        }
+        checkAndExpand(state.tree);
+      }
+      render();
+    });
+
+    btnClearSearch.addEventListener('click', () => {
+      searchInput.value = '';
+      state.searchQuery = '';
+      btnClearSearch.classList.add('hidden');
+      render();
+    });
+
+    document.getElementById('btnThemeToggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      render();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        detailDrawer.classList.add('translate-x-full');
+        state.selectedNodeId = null;
+        render();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      render();
+    });
+
+    render();
+    fitTreeToScreen();
+  </script>
+</body>
+</html>
