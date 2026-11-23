@@ -1,0 +1,19 @@
+# Midias pesadas ficam apenas na maquina local (nunca subir para o GitHub)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aiff
+*.psd
+*.prproj
+*.aep
+
+# Temporarios do sistema e Python
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
