@@ -1,7 +1,7 @@
 # Contexto de Handoff: Vinheta Oficial do Canal Mais Leads, Por Favor (MLPF)
 
-> **Última atualização:** 30/11/2026 (noite, PC de casa)
-> **Status geral:** Visual **100% aprovado**. Jingle **quase lá** (V5 chegou muito perto; falta o ajuste fino final amanhã no trabalho).
+> **Última atualização:** 01/12/2026 (manhã, PC do trabalho)
+> **Status geral:** Visual **100% aprovado**. Novo áudio de coro celestial adicionado (`assets/floraphonic-heavenly-choir-transition-1-reverb-189875.mp3`) e projeto iniciado no **CapCut** (lembrar de consultar o CapCut em casa).
 > **Pasta do projeto:** `Identidade Visual/Vinheta-Canal-MLPF/`
 
 ---

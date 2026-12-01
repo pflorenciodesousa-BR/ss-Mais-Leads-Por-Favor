@@ -17,7 +17,7 @@ SR = 48000
 DUR = 4.5
 N = int(SR * DUR)
 
-BASE_DIR = r"c:\Users\PC\Antigravity\ss-Mais-Leads-Por-Favor\Identidade Visual\Vinheta-Canal-MLPF"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUT_WAV = os.path.join(BASE_DIR, "assets", "jingle_mlpf_4.5s.wav")
 
 

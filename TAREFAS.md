@@ -9,7 +9,8 @@
 
 ## Para fazer em casa
 
+- [ ] **Consultar o projeto da vinheta no CapCut** *(adicionada em 01/12/2026 — criado no trabalho junto com o novo áudio `Identidade Visual/Vinheta-Canal-MLPF/assets/floraphonic-heavenly-choir-transition-1-reverb-189875.mp3`)*
 - [ ] **Montar a vinheta** *(adicionada em 30/11/2026)*
   - [x] Animação da mãozinha (arquivos base em `Identidade Visual/Vinheta-Canal-MLPF/`)
   - [x] Entrada do nome em cena (`MAIS LEADS, POR FAVOR` contraindo para `MLPF`)
-  - [ ] Trilha sonora / jingle final (V5 quase pronta — continuar no trabalho amanhã)
+  - [ ] Trilha sonora / jingle final (áudio `floraphonic-heavenly-choir-transition-1-reverb-189875.mp3` adicionado e projeto iniciado no CapCut — consultar em casa)

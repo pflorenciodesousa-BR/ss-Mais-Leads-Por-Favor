@@ -6,6 +6,7 @@
 *.webm
 *.wav
 *.mp3
+!Identidade Visual/Vinheta-Canal-MLPF/assets/floraphonic-heavenly-choir-transition-1-reverb-189875.mp3
 *.m4a
 *.aiff
 *.psd
