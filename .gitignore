@@ -12,8 +12,10 @@
 *.prproj
 *.aep
 
-# Temporarios do sistema e Python
+# Temporarios do sistema, Python e render de frames
 __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+_frames/
+_frames_45s/
