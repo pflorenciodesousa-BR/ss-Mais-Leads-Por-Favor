@@ -6,6 +6,8 @@
   - [ ] Fazer o ajuste fino do jingle a partir da V5 (`gerar_jingle_v5.py`) ou integrar áudio gerado via `prompt_jingle_ia.md`
   - [ ] Exportar o vídeo definitivo oficial (`16:9` 1080p 60fps e, se quiser, versão `9:16` para Shorts/Reels)
   - [ ] Limpar arquivos temporários/rascunhos antigos da pasta `Vinheta-Canal-MLPF/`
+- [ ] **Criar Reels derivado do Ep. #01: Economia Real vs. Creator Economy** *(para fazer depois de gravar o Vídeo #01 do YouTube; pauta registrada na seção 10 de `Producao-de-Conteudo/Roteiros Youtube/01_destravando_medo_conteudo/estrutura_narrativa_01_destravando_medo_conteudo.md`: explicar a diferença entre Economia Real e Creator Economy e mostrar como quem é da Economia Real pode potencializar o negócio com a Creator Economy, e um virar o outro)*
+- [ ] **Bater o martelo na frase fixa da Identidade do Canal (MLPF)** *(definir a apresentação padrão que vai entrar depois da vinheta em todo vídeo do YouTube + gancho curto pro tema do episódio; pendente na seção 2 de `estrutura_narrativa_01_destravando_medo_conteudo.md`)*
 
 ## Para fazer em casa
 
