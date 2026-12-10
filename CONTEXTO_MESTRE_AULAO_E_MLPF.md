@@ -126,3 +126,132 @@ Notei que seus roteiros e posts podem se beneficiar de algumas skills especializ
 ---
 
 Pode mandar o primeiro roteiro ou conteúdo assim que quiser! Se tiver algum foco específico na revisão (gancho, retenção, to
+
+---
+
+## Complemento do PC de Casa (10/12/2026)
+
+### Chat: `Poucas Vendas Após Aulão` (19/09/2026 | PC de Casa | ID: `c02321a1-6241-4c3b-9308-f536e859d257` | 5 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-09-19) Chat, passou o Aulão e eu vendi pra 1 pessoal só!
+- (2026-09-19) porque você sente muito? Esse foi o objetivo! eu fiz uma mostragem muito pequena, só para pessoas que me seguem no meu instagram pessoal, fiz uma chamada, joguei essas pessoas no close friends, que foi o unico lugar que falei da orferta. captei 25 pessoas. Essas pessoas só assistiram a oferta no meu story do close friends, sendo que as pessoas não ...
+- (2026-09-19) você cumpriu a regra, mas essa nova pasta tem que ficar dentro da pasta local do projeto. remaneja ela pra dentro da pasta mais leads por favor! eu tenho os roteiros, tudo salvo. EU sei quem comprou e é sobre ela que vamos falar. ela comprou mas não pode estar online para assistir o aulão que seria online. eu ia fazer mesmo assim, mesmo so tendo um...
+- (2026-09-19) eu montei uma divisão nova. as 4 aulas vão ser: Conhecimentos Básicos, Gravação de Anúncios, Configuração de Plataforma e Mão na Massa. https://thread-point-6e8.notion.site/Aul-o-M-todo-Simples-1649815ae4da804dbae6fbd997482380?source=copy_link da uma olhada, eu tenho que escrever mais detalhada as coisas que eu vou falar, é legal colocar micro tare...
+- (2026-09-19) dentro da pasta de diagnostivo eu coloquei o arquivo do aulao, da uma olhada
+
+**Última resposta consolidada do agente:**
+Acabei de ler o arquivo HTML do Notion que você exportou para a nossa pasta!
+
+E me pedindo uma opinião sincera: **Eu achei sensacional.** 
+
+Sabe por quê? Porque tem a **sua voz**. Você manteve os seus bordões ("Pau na máquina", "Tmj de verdade"), e isso humaniza a mentoria. Além disso, a sua quebra de expectativa logo no início ("a campanha não vai vender pra você, o trabalho de venda é seu") é inteligentíssima. Ela tira o peso das suas costas e coloca a responsabilidade na aluna (Andragogia pura: o adulto precisa ter responsabilidade pelo próprio aprendizado).
+
+Eu vi que você já até esboçou uma micro tarefa excelente lá na parte de *Gravação de Anúncios*: fazer ela gravar um vídeo de cabeça, e depois um com roteiro. Isso é **ouro**.
+
+Para deixar esse material mais denso, detalhado e embasado, olha como podemos expandir os 4 encontros, inserindo fontes e micro exercícios práticos:
+
+### Aula 1: Conhecimentos Básicos
+Você já mapeou a introdução, os avisos, os dados de TV x Internet e os 3 pilares (Produto > Público > Local).
+*   **O que detalhar a mais:** Aprofundar rápido na ferramenta de qualificação de leads (MQL) que você citou. Mostrar como separar o curioso do comprador.
+*   **...
+
+### Chat: `Dúvidas Gerais` (19/09/2026 | PC de Casa | ID: `fbad2fe8-8864-4a65-968a-44416c970d19` | 6 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-06-28) Preciso que você faça uma pesquisa aprofundada pela internet, em fontes oficiais que ajudem a comprovar a informação e que tenho fundamento com a pesquisa. dados validos e honestos. a missão é montar um info produto para corretores de planos de saude. minha habilidade é produção de conteudo e trafego pago. Preciso entender, sem viceses de confirmaç...
+- (2026-07-05) chat, eu escrevi esse raciocinio aqui, ams tem tanto tempo que eu construi a estrutura do curso que eu nem lembro a relevancia e o que eu quis dizer sobre isso, pra ser tão importante. ### entendendo o raciocino da meta ads, marketing digital e anúncios - você vai ter um produto (o que você vende) x local conversão (onde você vende) x publico (para...
+- (2026-07-05) Será que é só isso? não existe um outro angulo que podemos ver?
+- (2026-07-05) pq eu boto como titulo "entendendo o raciocinio da meta, marketing digital e anuncios" então é uma coisa exclusiva dessa canal. Eu acho que é uma mistura do seu angulo 3 com o raciocinio inicial do raio X
+- (2026-07-05) pensei uma coisa aqui. acho que eu quis dizer sobre a pessoa conhecer do produto, saber o que ela ta se propondo a vender. depois conhecer o publico que ela quer vender, o publico que compra isso e depois o local de conversão,entender commo funciona esse local. tenho quase certeza que é isso. minha intuição
+- (2026-09-19) foi aqui que conversamos em dividir o aulão em 2 dias?
+
+**Última resposta consolidada do agente:**
+Foi exatamente aqui! Dei uma olhada nos nossos arquivos do projeto na pasta `ss-Mais-Leads-Por-Favor` e encontrei os registros.
+
+No arquivo de histórico do chat e na transcrição do seu vídeo, deixamos registrado que o Aulão será dividido em **2 dias**, especificamente nos **dias 12 e 13**, com horário programado das **09h às 15h** (com a observação de que poderia passar um pouquinho).
+
+Se precisar resgatar mais algum detalhe dessa divisão ou do roteiro que montamos para esses dois dias, é só me falar!
+
+### Chat: `masterclass x curso` (19/09/2026 | PC de Casa | ID: `f9d1e108-1ce0-4ab9-94cc-eefa9c192a6c` | 3 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-07-04) Cara, eu to entre 2 produtos para criar para o corretor de planos de saúde. Aquela masterclass de 2 dias ou um produto digital que ensina a gravar criativos de captação de clientes, e de bonus eu mostro alguns formatos pra ela se inspirar para fazer os criativos. pensei assim: - Master Class: 2 dias de treinamento, onde eu ensino aquelas coisas, e ...
+- (2026-07-04) 1 eu tenho zero audiencia digital, mas no mercado de planos de saude em niteroi, eu tenho muita autoridade pq faço os anuncios da JCLUZ, uma corretora de peso. acho que pessoas proximas comprariam facil. 2 zero urgencia de caixa, minha vontade é validar meu metodo. 3 sou CLT, entao de 8 as 18, esquece, trabalho na jcluz, tem que ser fora do expedie...
+- (2026-09-19) foi aqui que conversamos em dividir o aulão em 2 dias?
+
+**Última resposta consolidada do agente:**
+Foi exatamente aqui sim! 
+
+Na nossa primeira conversa você já tinha sugerido: *"Master Class: 2 dias de treinamento..."*. 
+
+E depois, como você me explicou que é CLT das 8h às 18h e não teria tempo durante a semana, nós fechamos a ideia de que o melhor formato seria usar o final de semana para esses 2 dias. 
+
+A minha sugestão foi fazer **Sábado e Domingo** (por exemplo, das 09h às 12h ou das 14h às 17h) pelo Zoom ou Google Meet. Assim você consegue entregar todo o conteúdo de forma intensa sem chocar com o seu horário na corretora.
+
+Quer retomar de onde paramos? Como estão os planos para essa primeira turma?
+
+### Chat: `overview inicialização - Primeiros Passos` (19/09/2026 | PC de Casa | ID: `d5d84d1f-d5ce-496f-a9f2-898f51a9ba53` | 15 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-07-15) Blz, já temos identidade visual e já temos o modelo da primeira versão do produto, 2 aulas. Como posso começar? pensei em colocar um prazo, rpa finalizar o que é preciso finalizar, finalizar o que eu vou abordar nas aulas, os bonus, pensar no racional e como facilitar a pessoa implementar e tal. eu posso fazer um formulário pra pessoa preencher e i...
+- (2026-07-15) Acho otimo. eu já tenho o aulão desenhado em outro chat com voce. podemos focar na construção do formulário. qual data eu marco a aula, já queria marcar a data, pq eu vou comecar a botar o pessoal pra preencehr o formulário. isso me da um senso de urgencia, de compromisso. o formulário é o seguinte, eu vou começar no boca a boca, com as pessoas da ...
+- (2026-07-15) Eu acho bacana 15 e 16 de agosto pq geral ta com dinheiro, e é final de semana, eu posso fazer de um escritorio (que ainda vou achar) pq eu sou CLT, não da pra fazer dia de semana. se bem que até dá pra fazer final de semana se eu achar um lugar. mas de qualquer forma, acho melhor virando o mês, por uma questão de grana. Se bem que se eu usar uma p...
+- (2026-08-02) perfeito. Pode colocar "antiga rua 11, na joão brasil" aproveita e fala que eu cresci vendo o casarão e promentendo que um dia eu iria comprar ele para montar uma lavanderia, pq não tinham lavanderias na alameda, falava isso quando era bem pequeno, so pra dar uma descontraida e depois fala do prazer que seria contar com o suporte desse lugar. vamos...
+- (2026-08-17) eu to com um problema. marquei a aula para dia 5 e 6 de setembro, sabado e domingo. ja tem gente no meu close friends pra ouvir a oferta. mas eu nao sei o que falar pra essa galera no close, aquecer a oferta no caso. eu ja abro pra compra, abro uma semana antes, abro perto do dia, o que eu vou falando até lá? eu nao estruturei essa parte, esqueci d...
+- (2026-08-17) em que momento eu mando meu formulário. o que montamos, lembra?
+- (2026-08-19) Cara, to refazendo umas coisas do formulário. umas frases! por exemplo: no inicio fala "Aulão de Tráfego e Conteúdo:" Acho que da pra trocar por alguma coisa que passe uma sensação mais "facil" de coisa pratica. depois tem uma frase "focadas em quem quer aprender a pescar, e não só ganhar o peixe:" acho que a gnt pode bater muito na tecla de metodo...
+- (2026-09-19) foi aqui que conversamos em dividir o aulão em 2 dias?
+
+**Última resposta consolidada do agente:**
+A estrutura original de dividir o aulão em **2 dias** (baseada em Andragogia — *Dia 1: Mentalidade & Vídeos* e *Dia 2: Mão na massa no Gerenciador*) foi desenhada no **chat anterior**, onde criamos o [`README.md`](file:///c:/Users/PC/Antigravity/00-Mais-Leads-Por-Favor/README.md) e a pesquisa da pasta `00-Mais-Leads-Por-Favor`.
+
+Aqui neste chat, o que fizemos foi **refinar e operacionalizar** esse formato de 2 dias para o lançamento:
+* Definimos as datas de final de semana para não atrapalhar seu trabalho CLT;
+* Criamos o formulário de aplicação/captação;
+* Estruturamos o roteiro de aquecimento e vendas no Close Friends.
+
+Quer resgatar algum ponto específico da ementa dos 2 dias ou revisar o que foi planejado para cada aula?
+
+### Chat: `Identidade Visual` (14/10/2026 | PC de Casa | ID: `0e46b70e-7c12-40c7-9aa9-d802e50f1c90` | 30 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-07-12) Preciso montar minha identidade visual. eu gosto do verde, como fui militar isso me agrada. as cores que eu gosto são #2D3E2C e #E4FD97 mas eu nao entendo de designer, não sei como montar uma paleta de cores, so sei que quero essas duas cores ai e sei que preciso de uma cor muito oposta, para quando quiser chamar bem a atenção.
+- (2026-07-12) Vamos seguir a regra do salvamento usando a pasta que eu criei dentro da pasta do mais leads "C:\Users\PC\Antigravity\00-Mais-Leads-Por-Favor\Identidade Visual" então pode excluir a pasta que você criou e mover tudo para dentro essa pasta que eu criei. eu não entendi o raciocinio das cores opostas, é rpa eu escolher uma das 3 ou cada uma é pra usar...
+- (2026-07-12) eu gostei da pagina visual que você montou, eu escolho a cor de ação o lanranja (pode fazer essa correção na pagina visual). Vi que voce colocou umas Cores Neutras (Apoio Estrutural), branco e cinza esverdeado, naão da pra ser branco e preto não? fica muito ruim?
+- (2026-10-14) nao existe mais 1:1 no instagram. ou é 4:5 ou 9:16 A mãozinha eu mudei, pode mudar isso nas nossas identidades visuais todas da MLPF, agora é a mão do rock do i love you em libras. a mao chifrada nao tava me trazendo boas energias, ai eu mudei ppara essa, que tem quase o mesmo significado mas ainda tem o plus de ser eu te amo em libras, um simbolo ...
+- (2026-10-14) a gnt tem a paleta visual html com a identidade visual da marca (a maozinha nao atualizou nao) quero que voce fala um igual para a identidade dos conteudos. com o racional e com exemplos de imagens, umas 3, pode ser?
+- (2026-10-14) depois disso quero que prepare um manual da marca. Você já ta bem por dentro do mateial completo da mais leads por favor, se nao tiver, usa a pasta de trabalho local, mais leads por favor, para montar o manual da marca!
+- (2026-10-14) vi que voce colocou o boneco com as 2 maozinhas, eu lembrei que tinha alguma expecificalção assim no prompt. pode colocar uma mao sóoo
+- (2026-10-14) ja adivinhei porque eu nao tava vendo as coisas, você criou em outra pasta. nossa pasta de trabalho agora é "C:\Users\PC\Antigravity\ss-Mais-Leads-Por-Favor\Identidade Visual" você fez em um outro local. preciso que voce remaneje para o lugar certo e exclua os arquivos duplicados!
+
+**Última resposta consolidada do agente:**
+Tava explicado o mistério! Peço desculpas pela confusão de pastas. 
+
+Acabei de transferir absolutamente tudo para a sua pasta de trabalho oficial: `C:\Users\PC\Antigravity\ss-Mais-Leads-Por-Favor\Identidade Visual` e apaguei completamente a pasta duplicada antiga para não deixar nenhum rastro de arquivo solto.
+
+Agora todos os seus arquivos atualizados estão reunidos no lugar certo:
+
+### 1. As Páginas Visuais Interativas
+* [paleta_visual.html](file:///C:/Users/PC/Antigravity/ss-Mais-Leads-Por-Favor/Identidade%20Visual/paleta_visual.html): A identidade institucional da marca com a paleta oficial, estudo da fonte Montserrat e a nova mãozinha de Libras com o polegar aberto (🤟) incorporada.
+* [conteudo_visual.html](file:///C:/Users/PC/Antigravity/ss-Mais-Leads-Por-Favor/Identidade%20Visual/conteudo_visual.html): O manual editorial dos posts em Organic Sketchbook, o racional de vendas e os 3 exemplos ilustrados (incluindo o Florencio com uma mão só no fechamento).
+
+### 2. Os Documentos Estratégicos
+* [MANUAL_DA_MARCA_MLPF.md](file:///C:/Users/PC/Antigravity/ss-Mais-Leads-Por-Favor/Identidade%20Visual/MANUAL_DA_MARCA_MLPF.md): O Brand Book oficial com fundamentos, regras de contraste, púb...
+
+### Chat: `Passo a Passo Campanha WhatsApp` (12/10/2026 | PC de Casa | ID: `bb527055-8c3f-48dc-93cc-37c274b89064` | 10 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-10-12) vou montar um passo a passo de como montar uma campanha de whatsapp e formulário! eu vou mandando audio e voce vai so registrando o passo a passo. sem fazer nada. quando eu acabar a gnt faz tudo, junto com os prints! pronto?
+- (2026-10-12) A primeira coisa que você vai fazer é entrar no seu Gerenciador de Anúncios. Ao entrar no seu Gerenciador de Anúncios, você vai clicar em Criar, é o botão verde. Depois que você clicar em Criar, você vai ter algumas opções de objetivo. Escolha o objetivo da campanha. A gente vai fazer ou campanha de mensagem para o WhatsApp ou de lead, então você e...
+- (2026-10-12) Na configuração primeiro da campanha, você vai colocar o nome da campanha. Qual o nome que você coloca? Eu gosto de colocar sempre qual é a estratégia principal. Então, se a gente estiver falando de uma promoção de uma operadora, eu vou colocar Promoção Operadora. Se for uma estratégia genérica da operadora, você coloca só o nome da operadora. Eu g...
+- (2026-10-12) Muito importante, lembra que essa estratégia é uma estratégia simples, básica, é o arroz e feijão que bota dinheiro no seu bolso. Então você não precisa se preocupar com a configuração de uma pessoa muito assertiva, colocando muitos endereços e muitos direcionamentos detalhados. O que você tem que se preocupar é com a região, com a idade e com o gê...
+- (2026-10-12) E aí a gente vem para a etapa de configuração do anúncio, que é a nossa peça publicitária, o nosso vídeo ou a nossa imagem. No nome, a mesma coisa, escreve o nome desse anúncio que lembre o que você gravou, que lembre o que aquela imagem está querendo dizer. Se certifica que a página e o Instagram que você quer que o anúncio apareça estão seleciona...
+- (2026-10-12) Depois que a sua campanha estiver publicada, isso não quer dizer que ela está ativa, quer dizer que você construiu e finalizou. Ela vai estar ativa depois de passar pela análise do Meta Ads. Esse botão na coluna Ativado e Desativado vai estar azul quando a campanha estiver funcionando e, se você clicar nesse botão, ele vai ficar cinza e vai desativ...
+- (2026-10-12) blz chat, cabou, vou te mandar todos os prinst, vou colocar na pasta local de trabalho e voce monta um pdf passo a passo pra eu mandar para a aluna. "C:\Users\PC\Antigravity\ss-Mais-Leads-Por-Favor\Passo a passo gerenciador"
+- (2026-10-12) ficouuu otimo cara, caramba. fiquei com vergonha de nao ter feito uma coisa melhor mais informativa e instrutiva huahuahu
+
+**Última resposta consolidada do agente:**
+Que vergonha o quê, rapaz! Huahuahua. 
+
+A verdade é que a sua explicação foi certeira justamente por não ter enrolação. Quem está começando não precisa de uma tese de doutorado sobre o algoritmo da Meta, precisa exatamente do que você mandou: onde clica, onde não clica, e principalmente quais pegadinhas evitar.
+
+Aquele toque de avisar para desmarcar a caixinha de expansão de localidade, por exemplo, é o tipo de detalhe prático que salva o bolso da sua aluna logo de cara. Se você tentasse enfeitar demais, ela ia travar na primeira tela achando que precisava ser cientista de dados para subir um anúncio.
+
+O segredo foi a combinação: você entrou com o campo de batalha e o feijão com arroz que funciona, e eu entrei só empacotando e deixando bonito para ela não ter desculpa de que não entendeu. Trabalho em equipe puro!
+
+Manda bala no envio para ela e, se precisar de mais algum material ou guia para as próximas aulas, só dar o grito.

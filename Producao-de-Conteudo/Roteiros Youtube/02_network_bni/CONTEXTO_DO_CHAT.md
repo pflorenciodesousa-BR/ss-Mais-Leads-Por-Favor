@@ -22,3 +22,35 @@ Olha por quê:
 
 * **Onde ele tem cara de A (Progressiva):** Na Resolução A, você segura o veredito final porque o espectador precisa entender as peças antes. Repara que você mesmo fez isso ao longo da revisão (tirou os spoilers do gancho e das transições) para que a pessoa passasse primeiro pelo histórico Brasil/EUA, pelos 73,1% da ANS, pelo fator psicológico e pela conta de R$ 850 a R$ 1.000 por mês antes de ouvir o veredito de se "vale a pena".
 * **Onde ele vira C (Escalada / Plot Twist):** Na Resolução C, quando você entrega o que a pessoa veio buscar, você abre uma dimensão maior por trás do assunto. Aqui isso acontece em dois momentos fortes: primeiro na Etapa 5, quando você sobrepõe o gráfico dos EUA no do Brasil e muda o debate de *"quanto custa o boleto"* para *"esse modelo tem teto territorial
+
+---
+
+## Complemento do PC de Casa (10/12/2026)
+
+### Chat: `#01 Grup Network` (01/12/2026 | PC de Casa | ID: `5671c2d7-bb11-42c1-b159-5d5fd626c02d` | 2 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-12-01) oi
+- (2026-12-01) olha só, tem um roteiro pronto para youtube na pasta de trabalho, traz para esse chat, e coloca o nome do chat com o nome do roteiro. o roteiro de Network BNI
+
+**Última resposta consolidada do agente:**
+Roteiro na mão! Puxei ele direto de [roteiro.md](file:///C:/Users/PC/Antigravity/ss-Mais-Leads-Por-Favor/Producao-de-Conteudo/Roteiros%20Youtube/02_network_bni/roteiro.md).
+
+Só um aviso rápido: eu não tenho acesso para renomear o título do chat aqui pela interface. Se quiser renomear aí no menu da conversa, o nome do episódio é:
+`Episódio 02: Grupos de Networking e BNI para Corretores de Planos de Saúde`
+
+Segue o roteiro completo:
+
+---
+
+# Roteiro de Vídeo (YouTube) | Canal Mais Leads, Por Favor
+**Episódio 02:** Grupos de Networking e BNI para Corretores de Planos de Saúde  
+**Formato:** Roteiro Palavra por Palavra (Locução Completa + Direção de Tela e Gráficos)  
+**Método Base:** Estrutura Mestre Definitiva de Roteiro (`ss-roteiros-youtube`) + Dossiê 01 (`01_tendencias_networking_com_notas.pdf`)
+
+---
+
+## Antes do Roteiro (Pré-Produção)
+
+### 1. Três Filtros Rápidos da Ideia
+* **Interessante para quem assiste:** Todo corretor de planos de saúde está vendo colegas postarem fotos em cafés da manhã de grupos de networking (como o BNI) dizendo que fecharam contratos grandes, e quer saber se essa estratégia realmente vale a pena ou se tem um custo invisível por trás.
+* **Original para mim...
