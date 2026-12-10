@@ -97,3 +97,38 @@ python "Identidade Visual\Vinheta-Canal-MLPF\render_vinheta.py"
 - `assets/punho_fechado_clean.png` e `assets/mao_abrindo_clean.png` — Sprites recortados da animação da mão.
 - `assets/fonts/Montserrat-*.ttf` — Fontes oficiais da marca.
 - `storyboard/STORYBOARD_COMPLETO.png` + 6 frames individuais.
+
+
+---
+
+## 5. Registro Consolidado dos Chats do Trabalho (10/12/2026)
+
+### Chat: `Vinheta e Logo Sonora` (01/12/2026 | ID: `50da89f6-e518-4c8e-9486-a2a1768e9baf` | 5 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-12-01) ONTEM EU TAVA FAZENDO A VINHETA DO CANAL E PAREI NA PARTE DO JINGLE, CONSULTA A PASTA LOCAL PARA PUXAR O CONTEXTO!
+- (2026-12-01) TEM NA PASTA TODOS OS JINGLES QUE VOCE FEZ?
+- (2026-12-01) CONSEGUE FAZER OS AUDIOS ENTAO?
+- (2026-12-01) CONSEGUE FAZER OS AUDIOS ENTAO?
+- (2026-12-01) nao tem o render da vinheta nao?
+
+**Última resposta consolidada do agente:**
+Agora tem! Acabou de sair do forno:
+
+* [Vinheta_MLPF_4.5s_V2_Celestial.mp4](file:///C:/Users/Jcluz/Antigravity/ss-Mais-Leads-Por-Favor/Identidade%20Visual/Vinheta-Canal-MLPF/Vinheta_MLPF_4.5s_V2_Celestial.mp4)
+
+*(Não repara no `V2_Celestial` do nome do arquivo, que era só o nome fixo no script: ele já foi montado com a animação aprovada + o **jingle V5**.)*
+
+E o melhor: como os 270 frames já ficaram gerados aí na máquina, qualquer ajuste que a gente fizer no áudio agora vira um `.mp4` novo em 2 segundos, sem precisar renderizar a imagem toda de novo. Assiste aí e me fala o que achou!
+### Chat: `Montar Vinheta Para Casa` (30/11/2026 | ID: `a922c3c3-38f1-458b-80d9-bcb5d62b6d9a` | 2 turnos)
+**Principais pedidos e decisões do usuário:**
+- (2026-11-30) cara, tem uma tarefa pra voce anotar ai, pra eu fazer em casa! Eu tenho que montar a vinheta. Animação da mãozinha, depois o nome entrando em cena e uma trilha sonora!
+- (2026-11-30) deixa no esquema ai pra quando eu puxar os arquivos em casa ele me lembrar de fazer isso!
+
+**Última resposta consolidada do agente:**
+Tudo no esquema e já subido pro GitHub!
+
+Fiz duas coisas no projeto **Mais Leads Por Favor**:
+1. Criei a regra [lembrete-tarefas-casa.md](file:///C:/Users/Jcluz/Antigravity/ss-Mais-Leads-Por-Favor/.agents/rules/lembrete-tarefas-casa.md) para eu checar automaticamente o [TAREFAS.md](file:///C:/Users/Jcluz/Antigravity/ss-Mais-Leads-Por-Favor/TAREFAS.md) sempre que você puxar os arquivos ou abrir uma conversa nova lá em casa, te lembrando na hora do que está pendente.
+2. Fiz o commit e o push desses dois arquivos para a `main` (`fcd7d60`).
+
+Assim que você der `git pull` em casa e me chamar no projeto, eu já te dou o toque da vinheta! (Ah, deixei a pasta `Producao-de-Conteudo/Roteiros Youtube/02_network_bni/` de fora do commit para não subir nada que você não pediu.)

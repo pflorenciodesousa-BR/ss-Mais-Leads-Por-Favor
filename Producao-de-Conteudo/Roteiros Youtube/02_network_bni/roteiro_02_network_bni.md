@@ -109,15 +109,15 @@ Mas, neste vídeo, a gente vai usar o **BNI** como termômetro principal. E por 
 
 ---
 
-## 3. Identidade do Canal (Mais Leads)
+## 3. Identidade do Canal (Mais Leads, Por Favor)
 
 **[VINHETA CURTA DO CANAL: ~2 SEGUNDOS]**
 
-**[CENA 03: A-ROLL]**
-[falar quem sou eu e por que eu tenho autoridade]
-Eu sou o Pedro Florencio, e aqui no Mais Leads eu te ensino a usar produção de conteúdo, tráfego pago e posicionamento para você atrair clientes qualificados e vender mais planos de saúde. Vamos aprofundar e entender se vale a pena esse tal de grupo de networking, vem comigo e Pau na Máquina!
+**[CENA 03: A-ROLL — FRASE FIXA OFICIAL DO CANAL]**
 
-**[MARCAÇÃO DE CTA 1: Pedir LIKE para quem já é inscrito no canal]**
+Eu sou o Pedro Florencio, e esse é o Mais Leads, Por Favor, porque eu sei que é o que você mais quer na vida. Aqui a gente fala de tráfego pago, produção de conteúdo, estratégias de marketing e vendas. Se você caiu aqui agora, assiste tranquilo e se inscreve só se o conteúdo te ajudar. E você que já é inscrito, aperta o like senão seu contrato vai cair em pendência.
+
+**[MARCAÇÃO DE CTA 1: Já embutido na frase fixa oficial (recado leve pro novato + Like com "praga do bem" de mercado pro inscrito; variável por episódio, ex.: pendência / estorno de comissão)]**
 
 ---
 
@@ -214,6 +214,13 @@ E é aqui que você precisa prestar muita atenção numa frase que resume essa a
 # **"Uma estratégia comercial pode ser mais prazerosa de executar sem necessariamente ser mais EFICIENTE COMERCIALMENTE."**
 
 Guarda essa frase. Porque, quando você conversa com corretores, fica muito claro que boa parte da popularização desses grupos não vem exclusivamente do resultado que eles deixam no bolso, mas do alívio social e da sensação de movimento que eles entregam para quem estava cansado de trabalhar sozinho tomando vácuo no WhatsApp.
+
+**[MARCAÇÃO DE CTA DE COMENTÁRIO - Posição Flexível no Meio do Vídeo (Posicionamento / Vivência)]**  
+*(Entra com respiro entre o Like 1 da abertura e o Like 2 da Missão 3, bem no pico da provocação comportamental.)*
+
+Antes de eu abrir a conta exata em dinheiro e em horas que você paga pra sentar numa dessas cadeiras, me responde uma coisa aqui nos comentários: você já foi convidado ou já participou de algum grupo de networking assim? Na sua prática, trouxe contrato de verdade ou foi mais aquele café legal que não fechou a conta?
+
+> **Nota de repertório (opção para escolher na gravação):** caso prefira o ângulo mais amplo de pesquisa de pauta do canal, use a referência: *"Eu fico muito feliz se você comentar alguma coisa e o que vocês querem saber, qual a maior dificuldade e como eu posso ajudar!"* (escolhendo 1 pedido direto por vídeo).
 
 ---
 
@@ -408,9 +415,7 @@ Porque o grupo de networking é excelente, sim, para você se relacionar e const
 
 Agora, pensa na conta que a gente acabou de fazer: se estar num grupo presencial custa perto de mil reais por mês somando tudo e até 200 horas do seu ano para falar com uma sala de 35 pessoas, o que acontece quando você combina ou compara esse investimento com uma estratégia de **produção de conteúdo digital e tráfego pago**, onde você constrói a sua própria audiência sem depender de vaga na sala nem da carteira de 35 colegas?
 
-Qual dos dois caminhos te dá mais escala, mais previsibilidade e mais independência, e como usar um para alimentar o outro? Essa análise eu vou deixar para outro vídeo, é um bom tema, não acha? Deixa aí nos comentários se você quer ver grupo de networking versus produção de conteúdo.
-
-Se você já participa do BNI ou de outro grupo de networking, ou se já foi convidado para uma reunião, comenta aqui embaixo qual foi a sua experiência real na prática.
+Qual dos dois caminhos te dá mais escala, mais previsibilidade e mais independência, e como usar um para alimentar o outro? Essa comparação direta de grupo de networking versus produção de conteúdo eu vou destrinchar no próximo vídeo *(se já estiver publicado, aponta pra tela final; se ainda estiver na fila, convida a ficar ligado no canal)*.
 
 É isso, tmj de verdade!
 

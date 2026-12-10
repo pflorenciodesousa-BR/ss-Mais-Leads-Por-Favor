@@ -71,11 +71,13 @@
 
 ---
 
-## 3. Identidade do Canal (Mais Leads)
+## 3. Identidade do Canal (Mais Leads, Por Favor)
 
-* **Como fazer a ponte natural:**
-  * Usar o gancho da própria história para apresentar o canal em uma frase rápida e devolver a atenção pro conteúdo.
-  * **Direção de fala:** *"Eu sou o Pedro Florencio, e aqui no Mais Leads a gente traduz tráfego, posicionamento e comunicação para você atrair clientes qualificados e vender mais planos de saúde e seguros. Se você não quer que os seus anúncios e o seu WhatsApp pareçam grego pro seu cliente, já se inscreve aqui no canal e olha o que acontece na cabeça dele quando você manda uma mensagem ambígua."*
+* **[VINHETA CURTA DO CANAL: ~2 SEGUNDOS]**
+* **Frase Fixa Oficial do Canal (Aprovada para Teste de Retenção):**
+  > *"Eu sou o Pedro Florencio, e esse é o Mais Leads, Por Favor, porque eu sei que é o que você mais quer na vida. Aqui a gente fala de tráfego pago, produção de conteúdo, estratégias de marketing e vendas. Se você caiu aqui agora, assiste tranquilo e se inscreve só se o conteúdo te ajudar. E você que já é inscrito, aperta o like senão seu contrato vai cair em pendência."*
+  *(Variação contextual opcional pra este episódio de WhatsApp: "...aperta o like senão sua próxima cotação vai ficar nos dois tracinhos azuis pra sempre.")*
+* **[CTA 1 - Like na Apresentação]:** Já embutido na frase fixa oficial (recado leve pro novato + Like com brincadeira de mercado pro inscrito; sem cobrar inscrição antes de entregar valor).
 
 ---
 
@@ -108,6 +110,10 @@
     * *Frase ambígua do corretor:* *"Hoje eu quero falar sobre uma mudança muito importante no mercado de saúde suplementar que pode impactar o seu bolso."*
     * *O "Campos Elísios" na cabeça de quem está rolando o feed:* "Mudança para quem? Empresarial ou individual? Impactar para melhor ou para pior? Parece jornal nacional, vou passar o dedo."
 * **Recompensa:** O corretor se enxerga nos exemplos e percebe na hora como o "corretorês" cria parede entre ele e a venda.
+* **[CTA DE COMENTÁRIO - Posição Flexível no Meio do Vídeo (Pico de Identificação)]:**
+  * *Por que entra aqui:* logo depois que o corretor dá aquela risada se reconhecendo nos exemplos de "corretorês" no WhatsApp e nos vídeos, antes de entregar a ferramenta final (mantendo respiro em relação ao Like 1 e à Inscrição).
+  * *Pedido único principal (ancorado no trecho):* *"Seja sincero comigo aqui nos comentários: qual frase técnica ou 'bonitinha' você já mandou na cotação do WhatsApp que hoje você percebe que pode ter parecido grego pro cliente?"*
+  * *Opção de repertório (tom acolhedor / pesquisa de pauta, para escolher na gravação):* *"Eu fico muito feliz se você comentar alguma coisa e o que vocês querem saber, qual a maior dificuldade e como eu posso ajudar!"* *(adaptar puxando um pedido claro por vez, como qual trava de comunicação no WhatsApp a pessoa quer ver resolvida aqui).*
 * **Empurra para a Resolução:** *"Beleza, agora que você viu o perigo de deixar duas interpretações na mesa, como você garante que a próxima mensagem ou o próximo vídeo que você gravar vai ser entendido em menos de 3 segundos?"*
 
 ---
@@ -126,6 +132,9 @@
 * **Demonstração rápida ao vivo (Fechando o arco da história):**
   1. **Testando o pergaminho da feira:** *"Te vejo nos Campos Elísios."* -> Sei exatamente sobre o que é? *Mais ou menos (mitologia ou morte?).* Sei o que eu ganho? *Não.* (Reprovado no Duplo Sim!).
   2. **Testando um gancho de corretor corrigido:** *"Se você tem plano de saúde por CNPJ com 2 ou mais vidas [Pergunta 1: Sobre o que é? SIM!], existe uma regra de migração que reduz sua fatura mantendo exatamente os mesmos hospitais [Pergunta 2: O que eu ganho? SIM!]."*
+* **[CTA DE INSCRIÇÃO - No Pico de Encantamento, Antes do Fechamento (Etapa 8)]:**
+  * *Por que entra aqui:* você acabou de entregar a ferramenta prática do Duplo Sim e provou ao vivo como ela transforma a mensagem, antes de encerrar o vídeo (ritmo enxuto de vídeo mais curto: Like na apresentação + Comentário flexível no meio + Inscrição aqui, sem 2º like para não ficar repetitivo).
+  * *Direção de fala:* *"Se só esse teste dos dois SIMs já mudou o jeito como você vai mandar sua próxima cotação ou gravar seu próximo vídeo, se inscreve aqui no canal porque toda semana a gente desmonta esse tipo de trava na prática."*
 
 ---
 
