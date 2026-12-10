@@ -1,6 +1,6 @@
 # Estrutura Narrativa de Vídeo (YouTube) | Canal Mais Leads, Por Favor
 **Episódio #01 (Estreia do Canal):** Como Saber se Você Tá Pronto para Produzir Conteúdo?  
-**Status:** Estrutura Aprovada para Gravação *(pendência única: bater o martelo na frase fixa da Identidade do Canal)*  
+**Status:** FECHADO PARA GRAVAÇÃO *(estrutura e frase fixa oficial da Identidade aprovadas; teste de retenção previsto após publicação)*  
 **Formato:** Estrutura Guiada para Fala Pessoal Espontânea + 3 Blocos Fechados de Pesquisa e Dados  
 **Tipo de Resolução:** A - Progressiva (a resposta direta do título fica guardada para o final, segurando a retenção de quem busca o "segredo" para destravar)  
 **Objetivo Comercial:** 100% Construção de Autoridade e Posicionamento (Sem oferta direta)  
@@ -76,20 +76,21 @@
 ## 2. Identidade do Canal (`Mais Leads, Por Favor`)
 
 * **[VINHETA CURTA DO CANAL: ~2 SEGUNDOS]**
-* **[PENDÊNCIA REGISTRADA EM `TAREFAS.md`]:** Bater o martelo na **frase fixa padrão** de apresentação do canal (para repetir em todo vídeo) + encaixe curto do que vai acontecer no episódio atual.
-* **Rascunho provisório de apoio (calibrado para o #01, amplo e seguro para o CLT):**
-  * Apresentação direta: Pedro Florencio, mais de 10 anos trabalhando com marketing digital, tráfego e estratégias de aquisição.
-  * Missão do canal: apresentar o **Mais Leads, Por Favor** como um espaço pra traduzir produção de conteúdo, posicionamento e tráfego para profissionais e negócios da economia real atraírem clientes qualificados e oportunidades sem precisar virar personagem.
-  * **[CTA 1 - Like de estreia]:** Pedido rápido e leve de like pra quem já te conhece da caminhada ou já se identificou com o gancho, e chamar pro conteúdo (*"vem comigo e pau na máquina"*).
+* **Frase Fixa Oficial do Canal (Aprovada para Teste de Retenção):**
+  > *"Eu sou o Pedro Florencio, e esse é o Mais Leads, Por Favor, porque eu sei que é o que você mais quer na vida. Aqui a gente fala de tráfego pago, produção de conteúdo, estratégias de marketing e vendas. Se você caiu aqui agora, assiste tranquilo e se inscreve só se o conteúdo te ajudar. E você que já é inscrito, aperta o like senão [brincadeira contextual]."*
+* **Calibragem da brincadeira para o Episódio #01 (amplo e seguro para o CLT):**
+  * Como o #01 não expõe nicho específico de planos de saúde, troque o finalzinho padrão (*"seu contrato vai cair em pendência"*) por uma brincadeira universal de vendas/trabalho (ex.: *"senão seu próximo cliente vai dizer que precisa ver com o sócio"* ou *"senão vai dar tela azul bem na hora de salvar sua planilha"*).
+* **[CTA 1 - Like na Apresentação]:** Já embutido na frase fixa (com recado leve e sem cobrança de inscrição pro novato; acompanhar na curva de retenção pós-publicação). *(Bordão "Pau na máquina" ainda em avaliação para definir encaixe).*
 
 ---
 
-## 3. Missão Secundária 1: Entendendo o Medo + A "Terra Sem Lei" e o Julgamento
-*(Encarando logo de cara o medo mais visível: o que os outros vão falar)*
+## 3. Missão Secundária 1: Os 2 Tipos de Travas + A Sensação de "Terra Sem Lei" e o Julgamento
+*(Encarando logo de cara quem procrastina e o medo mais visível: o que os outros vão falar)*
 
-* **Abre (Fala pessoal):**
-  * Começar validando o que trava quase todo mundo na primeira camada: **o medo do julgamento**.
-  * Reconhecer sem hipocrisia que a internet parece mesmo uma **terra sem lei**, onde qualquer pessoa escondida atrás de uma tela comenta qualquer coisa sem filtro.
+* **Abre (Fala pessoal — frase de start):**
+  * Começar direto com a sua leitura prática: *"Cara, eu vejo dois tipos de pessoas: as que procrastinam e as que têm medo do julgamento."*
+  * Desenvolver rápido esse gancho: reconhecer quem simplesmente empurra com a barriga (e avisar que daqui a pouco vamos desmontar também a procrastinação disfarçada de perfeccionismo lá na frente) e puxar o foco pra primeira grande camada que trava quase todo mundo: **o medo do julgamento**.
+  * Reconhecer sem hipocrisia que a internet passa uma **sensação (um aspecto) de "terra sem lei"**: claro que hoje existem leis que punem excessos, não é bem sem lei de verdade, mas a tela cria aquela impressão de distância onde qualquer pessoa comenta qualquer coisa sem filtro.
 
 * **[BLOCO DE PESQUISA 01: O Efeito Holofote (Spotlight Effect)]**
   * **Na tela:** Comparação simples em barras: *O que você acha que reparam nos seus tropeços: ~46%* vs. *O que realmente notam: ~23% (Universidade Cornell, 2000)*.
@@ -121,6 +122,11 @@
   * Contar o ciclo interminável: você encontra uma IA ótima, prepara tudo nela pra sair um conteúdo impecável; quando você finalmente termina de configurar, já lançou outra IA melhor, você volta pra estaca zero e nunca termina, nunca fica perfeito!
   * **Exemplo atual (Meta Muse, lançada em 2026):** Citar a nova IA da Meta, o **Muse** (*Muse Image / Muse Video*, integrada ao ecossistema do Instagram, WhatsApp e Meta AI). Mostrar a lógica real por trás disso: toda vez que nasce uma ferramenta assim, **muita gente ganha acesso rápido e o que parecia diferencial técnico deixa de ser diferencial**, porque agora todo mundo consegue fazer.
   * **Virada de chave:** O único diferencial que sobra e que **IA nenhuma consegue substituir** é a **sua visão de mundo** (seu jeito de enxergar, filtrar e explicar o que você vive).
+
+* **[CTA DE COMENTÁRIO - Posição Flexível no Meio do Vídeo (Pico de Identificação)]:**
+  * *Por que entra aqui:* ponto exato entre o Like 1 (abertura) e o Like 2 (Bloco 5, caso Gleiverson), bem na hora em que quem assiste se enxerga preso entre cuidado técnico e loop de ferramentas/IA.
+  * *Pedido único principal (ancorado no trecho):* *"Antes de eu te mostrar o que tá escondido por trás desse perfeccionismo, me responde uma coisa aqui nos comentários: hoje, o que mais te trava pra ligar a câmera: o medo do julgamento, ficar medindo demais cada palavra ou ficar preso testando ferramenta e IA?"*
+  * *Opção de repertório (tom acolhedor / pesquisa de pauta, para escolher na gravação):* *"Eu fico muito feliz se você comentar alguma coisa e o que vocês querem saber, qual a maior dificuldade e como eu posso ajudar!"* *(adaptar puxando um pedido claro por vez, como qual dificuldade a pessoa quer ver destravada nos próximos vídeos).*
 
 * **Empurra para a próxima:** *"Então para de perfeccionismo técnico esperando ficar tudo pronto, lapidado e perfeito, porque esse perfeccionismo, na prática, tá escondendo outra coisa..."*
 
@@ -222,11 +228,11 @@
 
 *(Sem pedir like nem inscrição aqui no final, mantendo 1 única ação clara).*
 
-* **Opção A de Ponte (Conectando direto com o Episódio #02 de Networking / BNI):**
-  * *"E se você ainda tá balançando e pensando 'ah, prefiro não aparecer na internet e focar só em networking presencial, ir naqueles grupos de empresários seis e meia da manhã'... no próximo vídeo eu abri os números reais desse modelo pra mostrar se a conta fecha mesmo ou onde tá o teto escondido. Enquanto isso, me conta aqui nos comentários: você passou nos dois critérios ou ainda tem alguma trava te segurando? É isso, tmj de verdade!"*
+* **Opção A de Ponte (Preferencial quando o Episódio #02 estiver publicado, sem concorrer com comentário):**
+  * *"E se você ainda tá balançando e pensando 'ah, prefiro não aparecer na internet e focar só em networking presencial, ir naqueles grupos de empresários seis e meia da manhã'... neste próximo vídeo eu abri os números reais desse modelo pra mostrar se a conta fecha mesmo ou onde tá o teto escondido. Clica aqui que a gente continua lá. É isso, tmj de verdade!"*
 
-* **Opção B de Ponte (100% focada na conversa de estreia nos comentários):**
-  * *"Agora me responde com sinceridade aqui nos comentários: olhando pra esses critérios, você tá pronto e só tava adiando, ou tem alguma outra trava que eu não citei aqui? Comenta aí que eu quero ler todo mundo nesse vídeo 01. É isso, tmj de verdade!"*
+* **Opção B de Fechamento (Alternativa caso o Vídeo #02 ainda não esteja no ar na data da estreia):**
+  * *"E se esse vídeo de estreia te destravou em algum ponto, aproveita o comentário que eu te pedi lá atrás pra me contar qual tema você quer ver primeiro aqui no canal. Eu vou ler todo mundo nesse vídeo 01. É isso, tmj de verdade!"*
 
 ---
 
