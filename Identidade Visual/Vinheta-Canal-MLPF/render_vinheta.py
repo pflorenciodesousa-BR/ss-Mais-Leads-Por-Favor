@@ -27,7 +27,7 @@ STORYBOARD_DIR = os.path.join(BASE_DIR, "storyboard")
 LOGO_OFICIAL = os.path.abspath(os.path.join(BASE_DIR, "..", "OFICIAL", "MLPF Oficial.png"))
 PUNHO_PATH = os.path.join(ASSETS_DIR, "punho_fechado_clean.png")
 ABRINDO_PATH = os.path.join(ASSETS_DIR, "mao_abrindo_clean.png")
-JINGLE_WAV = os.path.join(ASSETS_DIR, "jingle_mlpf_v5_4.5s.wav")
+JINGLE_WAV = os.path.join(ASSETS_DIR, "logo_sonora_mlpf_oficial.wav")
 
 FONT_BLACK = os.path.join(FONTS_DIR, "Montserrat-Black.ttf")
 FONT_EXTRABOLD = os.path.join(FONTS_DIR, "Montserrat-ExtraBold.ttf")
@@ -290,8 +290,7 @@ def draw_text_animation(frame, t):
     dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
 
     def text_w(txt, fnt):
-        bb = dummy.textbbox((0, 0), txt, font=fnt)
-        return bb[2] - bb[0]
+        return dummy.textlength(txt, font=fnt)
 
     sec_alpha = clamp(1.0 - (contract_p / 0.42))
     sec_width_factor = 1.0 - contract_e
@@ -306,7 +305,8 @@ def draw_text_animation(frame, t):
 
     total_w = sum(widths) - letter_gap
     start_x = (W - total_w) / 2.0
-    base_y = H * 0.77 + lerp(38, 0, enter_e)
+    # Baseline única (anchor='ls') garante que vírgulas e tamanhos diferentes fiquem 100% alinhados na régua!
+    baseline_y = H * 0.805 + lerp(38, 0, enter_e)
 
     txt_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(txt_layer)
@@ -316,19 +316,13 @@ def draw_text_animation(frame, t):
         if is_init:
             alpha = int(round(255 * enter_e))
             col = (*COL_BRANCO, alpha)
-            bb = dummy.textbbox((0, 0), txt, font=font_init)
-            h_char = bb[3] - bb[1]
-            y_pos = base_y - h_char / 2.0 - bb[1]
-            draw.text((cur_x, y_pos), txt, font=font_init, fill=col)
+            draw.text((cur_x, baseline_y), txt, font=font_init, fill=col, anchor="ls")
             cur_x += widths[idx]
         else:
             if sec_alpha > 0.01 and widths[idx] > 1.0:
                 alpha = int(round(255 * enter_e * sec_alpha))
                 col = (242, 248, 240, alpha)
-                bb = dummy.textbbox((0, 0), txt, font=font_sec)
-                h_char = bb[3] - bb[1]
-                y_pos = base_y - h_char / 2.0 - bb[1]
-                draw.text((cur_x, y_pos), txt, font=font_sec, fill=col)
+                draw.text((cur_x, baseline_y), txt, font=font_sec, fill=col, anchor="ls")
             cur_x += widths[idx]
 
     if contract_p > 0.55:
@@ -337,7 +331,7 @@ def draw_text_animation(frame, t):
         bar_w = lerp(0, total_w * 0.72, le)
         bar_h = 6
         bx1 = W / 2.0 - bar_w / 2.0
-        by1 = base_y + 74
+        by1 = baseline_y + 22
         draw.rounded_rectangle(
             (bx1, by1, bx1 + bar_w, by1 + bar_h),
             radius=3,
@@ -418,7 +412,7 @@ def render_all():
     print("4/4 Montando grade de Storyboard + Vídeo MP4 com áudio via FFmpeg...")
     build_storyboard_sheet(key_frames)
 
-    mp4_path = os.path.join(BASE_DIR, "Vinheta_MLPF_4.5s_V2_Celestial.mp4")
+    mp4_path = os.path.join(BASE_DIR, "Vinheta_MLPF_OFICIAL.mp4")
     cmd = [
         "ffmpeg", "-y",
         "-framerate", str(FPS),
